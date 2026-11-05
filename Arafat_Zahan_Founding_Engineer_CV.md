@@ -70,6 +70,8 @@ Entrepreneurial Founding Engineer and Technical Leader with 6+ years of professi
 * **`react-native-paper-toast`:** Imperative toast notifications component integrated with Material Design / React Native Paper (~2,140/mo npm).
 * **`react-native-paper-alerts`:** Cross-platform imperative alert and confirm modal dialogs for iOS, Android, and Web (~520/mo npm).
 * **`mst-persistent-store`:** Persistent MobX-State-Tree store provider and custom hooks for React & React Native (~240/mo npm).
+* **`purrmission`:** Discord approval gate with HTTP API for automated engineering workflows (`kuasha420/purrmission`).
+* **`purr`:** Universal App Engine & priority installer for Arch Linux (`kuasha420/purr`).
 * **`antigravity-manager-bin`:** AUR package maintainer for Antigravity desktop tools (Arch Linux AUR).
 * **`jimha`:** Linux evdev input interceptor for child hardware isolation in Python (`kuasha420/jimha`).
 

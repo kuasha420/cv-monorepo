@@ -67,11 +67,24 @@ This repository hosts the source markdown, semantic HTML print templates, and co
   - Fully managed client project of Purrfect Software Limited. Lead Frontend Engineer architecting clinical triage workflows and appointment scheduling across Next.js 16 web and React Native / Expo mobile with bilingual localization (English/Bengali).
 - **Pawthy Secrets CLI (`@psl-oss/pawthy`):**
   - Zero-trust developer secret synchronization CLI built with hexagonal architecture, transactional outbox pattern, Fastify REST APIs, and Discord approval webhooks. Adopted across all internal monorepos.
+- **Agyis Harness (`kuasha420/agyis-harness`):**
+  - Enterprise extension harness and developer CLI for Google Antigravity™. Sub-second test benchmarks (<25s suite, 1,065 hermetic tests), telemetry lifecycle execution hooks, cleanroom specification verification, and zero-sudo auto-healing runtime matrix.
+- **Immortal (`project-immortal/immortal`):**
+  - Cleanroom reimplementation of Paladins: Champions of the Realm in Rust. High-performance game systems architecture, network protocol reverse engineering, and formal cleanroom verification.
+- **Knot Mesh (`kuasha420/knot-mesh`):**
+  - Distributed multi-node Linux/Wayland workspace fabric connecting desktop, laptop, and Steam Deck via KRDP and Linda Tuplespace batching under KDE Plasma 6.
+- **Mislty Modem Suite (`kuasha420/mislty`):**
+  - Reverse-engineered Linux desktop suite & control daemon for Qualcomm MDM9600 4G LTE modems with PipeWire 8kHz narrowband cellular voice bridge native to baseband hardware.
+- **Purrmission (`kuasha420/purrmission`):**
+  - Discord-based multi-user approval gate with HTTP API for automated engineering workflows and agent orchestration.
+- **Purr Universal App Engine (`kuasha420/purr`):**
+  - Smart multi-source package discovery & priority installer for Arch Linux & KDE Plasma (Project Tuki, CSP-IP).
 - **Published Open-Source Libraries (~7k Monthly npm Downloads):**
   - `react-native-paper-phone-number-input`: ~4,100 dl/mo
   - `react-native-paper-toast`: ~2,140 dl/mo
   - `react-native-paper-alerts`: ~520 dl/mo
   - `mst-persistent-store`: ~240 dl/mo
+  - `plasma-multiseat-kcm`: KDE Plasma 6 Multiseat KCM configuration module in QML and C++
   - `antigravity-manager-bin`: Arch Linux AUR package maintainer
   - `jimha`: Linux evdev input interceptor for child hardware isolation in Python
 

@@ -72,6 +72,8 @@ Staff Software Engineer and Web Platform Architect with 6+ years of professional
 * **`react-native-paper-toast`:** Imperative toast notifications component integrated with Material Design / React Native Paper (~2,140/mo npm).
 * **`react-native-paper-alerts`:** Cross-platform imperative alert and confirm modal dialogs for iOS, Android, and Web (~520/mo npm).
 * **`mst-persistent-store`:** Persistent MobX-State-Tree store provider and custom hooks for React & React Native (~240/mo npm).
+* **`chakra-ui-icons-compat`:** Compatibility layer for seamless component library upgrades to Chakra UI v3 (`purrfectsoft/chakra-ui-icons-compat`).
+* **`purrmission`:** Discord-based interactive approval gate with HTTP API for automated agent workflows (`kuasha420/purrmission`).
 * **`antigravity-manager-bin`:** AUR package maintainer for Antigravity desktop tools (Arch Linux AUR).
 * **`jimha`:** Linux evdev input interceptor for child hardware isolation in Python (`kuasha420/jimha`).
 

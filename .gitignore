@@ -1,0 +1,12 @@
+# Local agent and telemetry state
+.agents/
+data/
+scratch/
+tests/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store

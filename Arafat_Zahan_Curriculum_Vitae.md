@@ -84,8 +84,13 @@ Staff-level Systems Architect and Founding Engineer with 6+ years of professiona
 
 ## Selected Systems Projects
 
+* **Agyis Harness (`kuasha420/agyis-harness`):** Enterprise extension harness and developer CLI for Google Antigravity™. Sub-second test benchmarks (<25s suite, 1,065 hermetic tests), telemetry lifecycle execution hooks, cleanroom specification verification against typed obligation ledgers, and zero-sudo auto-healing runtime matrix.
+* **Immortal (`project-immortal/immortal`):** Cleanroom reimplementation of Paladins: Champions of the Realm in Rust. High-performance game systems architecture, network protocol reverse engineering, and formal cleanroom obligation ledger verification.
 * **Knot Mesh (`kuasha420/knot-mesh`):** Multi-node distributed Linux/Wayland workspace fabric connecting Arch Linux desktop, laptop, and Steam Deck via KRDP virtual monitors, remote PTY execution, and Linda Tuplespace batching.
-* **Qualcomm 4G LTE Linux Modem Daemon (`mislty`):** Linux desktop daemon for Qualcomm MDM9600 modems with PipeWire 8kHz narrowband cellular voice bridge native to baseband hardware.
+* **Qualcomm 4G LTE Linux Modem Daemon (`mislty`):** Linux desktop suite & control daemon for Qualcomm MDM9600 modems with PipeWire 8kHz narrowband cellular voice bridge native to baseband hardware.
+* **Purrmission (`kuasha420/purrmission`):** Discord-based multi-user approval gate with HTTP API for automated engineering workflows and agent orchestration.
+* **Purr Universal App Engine (`kuasha420/purr`):** Smart multi-source package discovery & priority installer for Arch Linux & KDE Plasma (Project Tuki, CSP-IP).
+* **Plasma Multiseat KCM (`kuasha420/plasma-multiseat-kcm`):** KDE Plasma 6 Multiseat KCM configuration module in QML and C++ for desktop seat isolation and hardware assignment.
 * **Toddler Input Shield (`jimha`):** Linux evdev input interceptor for child hardware isolation in Python (`kuasha420/jimha`).
 
 ---

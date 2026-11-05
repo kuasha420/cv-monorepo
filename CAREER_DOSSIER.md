@@ -1,8 +1,8 @@
 # Comprehensive Career Dossier: Arafat Zahan
 
 > **Single Source of Truth (SSOT)** for resume generation, portfolio positioning, and technical interview alignment.  
-> **Compiled:** October 2026  
-> **Status:** Factually verified across git logs, GitHub API, official HR records, payroll ledgers, and technical design documents.
+> **Updated:** November 2026 (Initial Compilation: October 2026)  
+> **Status:** Factually verified across git logs, GitHub API telemetry, official HR records, payroll ledgers, upstream Google repository PR logs, and technical design documents.
 
 ---
 
@@ -13,7 +13,7 @@
 * **Email:** `kuasha420@gmail.com`
 * **Phone / WhatsApp:** `+880 1841 832 034`
 * **Profiles:** [GitHub (@kuasha420)](https://github.com/kuasha420) • [Personal Site (kuasha.xyz)](https://kuasha.xyz) • [Portfolio (kuasha420.github.io)](https://kuasha420.github.io) • [LinkedIn](https://www.linkedin.com/in/arafat-zahan-a03502394/)
-* **Organizations:** `purrfectsoft`, `aladdinstudios`
+* **Organizations:** `purrfectsoft`, `project-immortal`, `aladdinstudios`
 * **Professional Experience:** 6+ years professional software engineering, building software since 2012
 * **Spoken Languages:** English (Professional working proficiency), Bengali (Native)
 
@@ -93,6 +93,12 @@
   * Role: Lead Frontend Engineer (Web & Mobile).
   * Architecting clinical triage workflows, appointment booking, and treatment session tracking across Next.js 16 web and React Native / Expo mobile with bilingual localization (English/Bengali).
   * Implemented end-to-end type safety, Vitest unit testing, Storybook component library, and Drizzle ORM persistence.
+* **Automated Agent Orchestration & Tooling:**
+  * **Purrmission (`kuasha420/purrmission`):** Architected Discord-based interactive approval gateway with HTTP API for human-in-the-loop agent action authorization.
+  * **Purr Universal App Engine (`kuasha420/purr`):** Multi-source package discovery and priority installer for Arch Linux / KDE Plasma.
+  * **Chakra UI Icons Compat (`purrfectsoft/chakra-ui-icons-compat`):** Compatibility layer easing component library upgrades to Chakra UI v3.
+  * **Emoji Forge (`purrfectsoft/emoji-forge`):** Purrfect Universe Emoji Registry and automated creation workflows.
+  * **Purrfect Discord Bridge (`purrfectsoft/purrfect-discord-bridge`):** Production Discord bridge bot for Purrfect Universe infrastructure.
 
 #### 2. Motion Mechanics Physiotherapy & Rehabilitation Hub — Co-Founder & Platform Architect (Oct 2025 – Sep 2026)
 * **Physical Clinic Launch & Operations:**
@@ -105,14 +111,29 @@
 
 ---
 
-### D. Selected Systems & Open-Source Projects
+### D. Selected Systems & Open-Source Projects (2025–2026 Innovations)
 
+* **Agyis Harness (`kuasha420/agyis-harness`):**
+  * Enterprise extension harness and developer CLI for Google Antigravity™.
+  * Implemented sub-second test benchmarks (<25s complete test suite, <0.75s module latency across 1,065 hermetic tests), telemetry lifecycle hooks (pre/post tool execution, terminal safety guards, anti-loop breakers, 2KB compactor, anti-drift plan boundary protection), cleanroom specification verification against typed obligation ledgers, and zero-sudo auto-healing runtime matrix.
+* **Immortal (`project-immortal/immortal`):**
+  * Cleanroom reimplementation of Paladins: Champions of the Realm in Rust.
+  * High-performance systems architecture, network protocol reverse engineering, and formal cleanroom obligation ledger verification.
 * **Knot Mesh (`kuasha420/knot-mesh`):**
-  * Distributed multi-node Linux/Wayland workspace fabric connecting Arch Linux desktop, laptop, and Steam Deck via KRDP virtual monitors, remote PTY execution, and Linda Tuplespace batching.
-* **`mislty`:**
-  * Reverse-engineered Linux desktop daemon for Qualcomm MDM9600 4G LTE modems with PipeWire 8kHz narrowband cellular voice bridge native to baseband hardware.
-* **`jimha` (`kuasha420/jimha`):**
-  * Linux evdev input interceptor for child hardware isolation in Python, intercepting raw `/dev/input` events to protect host OS while providing sensory audio-visual feedback.
+  * Distributed multi-node Linux/Wayland workspace fabric connecting Arch Linux desktop, laptop, and Steam Deck via KRDP virtual monitors, remote PTY execution, and Linda Tuplespace batching under KDE Plasma 6 Wayland.
+* **Mislty Modem Suite (`kuasha420/mislty`):**
+  * Reverse-engineered Linux desktop suite & control daemon for Qualcomm MDM9600 / Aleka UV310 4G LTE modems.
+  * Implemented sub-4s smart mode switching, out-of-band shadow telemetry, PipeWire 8kHz narrowband cellular voice bridge native to baseband hardware, PySide6/Qt6 desktop client, and D-Bus IPC.
+* **Purrmission (`kuasha420/purrmission`):**
+  * Discord-based multi-user approval gate with HTTP API for automated engineering workflows and agent orchestration.
+* **Purr Universal App Engine (`kuasha420/purr`):**
+  * Smart multi-source package discovery & priority installer for Arch Linux & KDE Plasma (Project Tuki, CSP-IP) written in Python.
+* **Plasma Multiseat KCM (`kuasha420/plasma-multiseat-kcm`):**
+  * KDE Plasma 6 Multiseat KCM configuration module in QML and C++ for desktop seat isolation and hardware assignment.
+* **Antigravity Manager AUR (`kuasha420/antigravity-manager-bin`):**
+  * Arch Linux AUR package maintaining binary distribution for Antigravity desktop tools.
+* **JimHa Child Interceptor (`kuasha420/jimha`):**
+  * Toddler-safe fullscreen interactive key-smash wonderland and Linux evdev input interceptor for child hardware isolation in Python, intercepting raw `/dev/input` events to protect host OS while providing sensory audio-visual feedback.
 
 ---
 
@@ -138,21 +159,42 @@
 
 ---
 
-## 4. Published Open-Source Libraries (~7,000 Monthly npm Downloads)
+## 4. Published Open-Source Libraries & Systems
 
-| Library / Tool | Registry | Monthly Usage | Description |
-| :--- | :--- | :---: | :--- |
-| **[`react-native-paper-phone-number-input`](https://www.npmjs.com/package/react-native-paper-phone-number-input)** | npm package | ~4,100 / mo | High-performance international phone number input with search modal and flag picker for React Native Paper. |
-| **[`react-native-paper-toast`](https://www.npmjs.com/package/react-native-paper-toast)** | npm package | ~2,140 / mo | Imperative toast notifications component, provider, and custom hook for React Native Paper. |
-| **[`react-native-paper-alerts`](https://www.npmjs.com/package/react-native-paper-alerts)** | npm package | ~520 / mo | Cross-platform imperative alert and confirm modal dialogs for React Native (iOS, Android, Web). |
-| **[`mst-persistent-store`](https://www.npmjs.com/package/mst-persistent-store)** | npm package | ~240 / mo | Persistent MobX-State-Tree store provider and custom consumer hooks for React and React Native. |
-| **[`antigravity-manager-bin`](https://aur.archlinux.org/packages/antigravity-manager-bin)** | Arch Linux AUR | AUR package | AUR package maintainer for Antigravity desktop tools. |
-| **[`jimha`](https://github.com/kuasha420/jimha)** | GitHub (Python) | Linux evdev | Linux evdev input interceptor for child hardware isolation in Python. |
+### High-Impact Component Libraries (~7,000 Monthly npm Downloads)
+| Library / Tool | Registry | Monthly Usage | Stargazers & Forks | Description |
+| :--- | :--- | :---: | :---: | :--- |
+| **[`react-native-paper-phone-number-input`](https://www.npmjs.com/package/react-native-paper-phone-number-input)** | npm package | `~4,100 / mo` | 11 Stars, 3 Forks | High-performance international phone number input with search modal and country flag picker for React Native Paper. |
+| **[`react-native-paper-toast`](https://www.npmjs.com/package/react-native-paper-toast)** | npm package | `~2,140 / mo` | 27 Stars, 8 Forks | Imperative toast notifications component, provider, and custom hook for React Native Paper. |
+| **[`react-native-paper-alerts`](https://www.npmjs.com/package/react-native-paper-alerts)** | npm package | `~520 / mo` | 19 Stars, 4 Forks | Cross-platform imperative alert and confirm modal dialogs for React Native (iOS, Android, Web). |
+| **[`mst-persistent-store`](https://www.npmjs.com/package/mst-persistent-store)** | npm package | `~240 / mo` | 17 Stars, 3 Forks | Persistent MobX-State-Tree store provider and custom consumer hooks for React and React Native. |
+
+### Systems, Agentic Infrastructure & Desktop Packages
+| Project | Registry | Primary Language | Highlights |
+| :--- | :--- | :--- | :--- |
+| **[`agyis-harness`](https://github.com/kuasha420/agyis-harness)** | GitHub | Python | Google Antigravity enterprise harness, telemetry hooks, cleanroom verification. |
+| **[`immortal`](https://github.com/project-immortal/immortal)** | GitHub | Rust | Cleanroom Paladins reimplementation in Rust. |
+| **[`knot-mesh`](https://github.com/kuasha420/knot-mesh)** | GitHub | Shell / Linux | Distributed Arch Linux & KDE Plasma 6 Wayland workspace mesh. |
+| **[`mislty`](https://github.com/kuasha420/mislty)** | GitHub | Python / Qt6 | Qualcomm MDM9600 Linux desktop suite & PipeWire 8kHz PCM audio bridge. |
+| **[`purrmission`](https://github.com/kuasha420/purrmission)** | GitHub | TypeScript | Discord approval gate with HTTP API for automated services. |
+| **[`purr`](https://github.com/kuasha420/purr)** | GitHub | Python | Smart multi-source app engine & installer for Arch Linux. |
+| **[`plasma-multiseat-kcm`](https://github.com/kuasha420/plasma-multiseat-kcm)** | GitHub | QML / C++ | KDE Plasma 6 Multiseat KCM configuration module. |
+| **[`antigravity-manager-bin`](https://aur.archlinux.org/packages/antigravity-manager-bin)** | Arch Linux AUR | PKGBUILD | Arch Linux AUR package for Antigravity desktop tools. |
+| **[`jimha`](https://github.com/kuasha420/jimha)** | GitHub | Python / evdev | Linux evdev input interceptor for child hardware isolation. |
 
 ---
 
-## 5. Honors & Community Leadership
+## 5. Technical Competencies & Architecture Arsenal
+
+* **Languages & Core Runtimes:** TypeScript, JavaScript, Python (3.11–3.13), Rust, PHP, C/C++, Shell / Bash, SQL, QML, HTML5/CSS3.
+* **Frontend, Web Platforms & Mobile:** React (18/19), Next.js (15/16 App Router), React Native / Expo, MobX / MobX-State-Tree, Redux, Tailwind CSS, tRPC, Drizzle ORM, Prisma, Fastify, Node.js, BackstopJS VRT, Storybook, Vitest, Jest.
+* **Systems, Linux & Networking:** Arch Linux, KDE Plasma 6 (Wayland), systemd service architecture, PipeWire / WirePlumber audio, D-Bus IPC, Linux evdev, KRDP, Qualcomm AT commands, Docker, Red Hat Enterprise Linux (RHCE curriculum), Cisco Networking (CCNA curriculum).
+* **Enterprise Architecture & Agentic Infrastructure:** Autonomous agent extension harnesses (`agyis-harness`), lifecycle execution hooks, cleanroom specification and typed obligation ledgers, zero-trust secrets orchestration (`pawthy`), Discord approval gates (`purrmission`), distributed worker sharding, concurrency leases, and streaming media pipelines (`yt-dlp` / FFmpeg daemon).
+
+---
+
+## 6. Honors, Awards & Community Leadership
 
 * **10up Summit "Uppie" Award Winner (Reykjavik, Iceland, May 2023):** Recognized for engineering excellence on Google Site Kit.
 * **Civic Leadership:** Rover Scout active leadership, crisis response, and community teamwork.
-* **Interests:** Linux systems, tactile hardware interfaces, precision agriculture automation.
+* **Interests & Horizons:** Linux systems programming, tactile hardware interfaces, precision agriculture automation.

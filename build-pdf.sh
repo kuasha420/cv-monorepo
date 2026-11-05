@@ -39,4 +39,21 @@ build_pdf "systems-architect.html" "Arafat_Zahan_Systems_Architect_CV.pdf"
 build_pdf "staff-fullstack.html" "Arafat_Zahan_Staff_FullStack_CV.pdf"
 build_pdf "founding-engineer.html" "Arafat_Zahan_Founding_Engineer_CV.pdf"
 
+PORTFOLIO_DIR="${PORTFOLIO_DIR:-/home/kuasha/Documents/kuasha420-portfolio}"
+if [ ! -d "$PORTFOLIO_DIR" ] && [ -d "$DIR/../kuasha420-portfolio" ]; then
+    PORTFOLIO_DIR="$(cd "$DIR/../kuasha420-portfolio" && pwd)"
+fi
+
+if [ -d "$PORTFOLIO_DIR" ]; then
+    echo "=== Mirroring PDFs to Portfolio Assets ==="
+    mkdir -p "$PORTFOLIO_DIR/assets/pdf" "$PORTFOLIO_DIR/assets/doc"
+    cp "Arafat_Zahan_Curriculum_Vitae.pdf" "$PORTFOLIO_DIR/assets/pdf/"
+    cp "Arafat_Zahan_Systems_Architect_CV.pdf" "$PORTFOLIO_DIR/assets/pdf/"
+    cp "Arafat_Zahan_Staff_FullStack_CV.pdf" "$PORTFOLIO_DIR/assets/pdf/"
+    cp "Arafat_Zahan_Founding_Engineer_CV.pdf" "$PORTFOLIO_DIR/assets/pdf/"
+    cp "Arafat_Zahan_Curriculum_Vitae.pdf" "$PORTFOLIO_DIR/assets/doc/cv.pdf"
+    echo "  [OK] Mirrored PDFs to $PORTFOLIO_DIR/assets/pdf/ and $PORTFOLIO_DIR/assets/doc/cv.pdf"
+fi
+
 echo "=== All PDFs compiled successfully! ==="
+

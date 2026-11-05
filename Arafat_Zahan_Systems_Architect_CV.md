@@ -66,8 +66,10 @@ Principal Systems Architect with 6+ years of professional software engineering e
 
 ## Selected Systems Projects
 
-* **Knot Mesh (`kuasha420/knot-mesh`):** Multi-node distributed Linux/Wayland workspace fabric connecting Arch Linux desktop, laptop, and Steam Deck via KRDP virtual monitors, remote PTY execution, and Linda Tuplespace batching.
-* **Qualcomm 4G LTE Linux Modem Daemon (`mislty`):** Linux desktop daemon for Qualcomm MDM9600 modems with PipeWire 8kHz narrowband cellular voice bridge native to baseband hardware.
+* **Agyis Harness (`kuasha420/agyis-harness`):** Enterprise extension harness & CLI for Google Antigravity™; sub-second test benchmarks, telemetry lifecycle hooks, and cleanroom obligation verification.
+* **Immortal (`project-immortal/immortal`):** Cleanroom reimplementation of Paladins in Rust; high-performance network protocol and obligation verification.
+* **Knot Mesh (`kuasha420/knot-mesh`):** Multi-node distributed Linux/Wayland workspace fabric connecting desktop, laptop, and Steam Deck via KRDP and Linda Tuplespace batching.
+* **Qualcomm 4G LTE Linux Modem Daemon (`mislty`):** Linux desktop suite & daemon for Qualcomm MDM9600 with PipeWire 8kHz narrowband audio bridge.
 * **Toddler Input Shield (`jimha`):** Linux evdev input interceptor for child hardware isolation in Python (`kuasha420/jimha`).
 
 ---
