@@ -1,26 +1,24 @@
+<!-- AGYIS: ALLOW-SHRINK -->
 # Arafat Zahan
-**Principal Systems Architect / Founding Engineer**
+**Principal Systems Architect, AI Engineer & Founding Engineer**
 
-Savar, Dhaka, Bangladesh (UTC+6) • kuasha420@gmail.com • +880 1841 832 034  
+Savar, Dhaka, Bangladesh (UTC+6) • Open to Remote Global • kuasha420@gmail.com • +880 1841 832 034  
 [kuasha.xyz](https://kuasha.xyz) • [github.com/kuasha420](https://github.com/kuasha420) • [npmjs.com/~kuasha420](https://www.npmjs.com/~kuasha420) • [linkedin.com/in/arafat-zahan-a03502394](https://www.linkedin.com/in/arafat-zahan-a03502394/)
 
 ---
 
-## Professional Summary
+## Summary
 
-Staff-level Systems Architect and Founding Engineer with 6+ years of professional software engineering experience (building software since 2012). Former technical lead on **Google Site Kit** at 10up, authoring 236 merged pull requests in Google's upstream repository and Google-approved technical design documents for an ecosystem powering **3M+ active production websites**. Lead architect of **Jasper**, designing a resilient distributed streaming pipeline and **Hosted Jasper**, a logically multi-tenant SaaS control plane with zero DevOps onboarding. Co-founder and platform architect of an outpatient physical rehabilitation clinic, directing physical facility launch and engineering its paperless clinical platform. Deep technical depth across TypeScript, Next.js (15/16), React, React Native / Expo, Node.js backend services, PostgreSQL, and Linux systems architecture.
+Software engineer and systems architect with 6+ years of professional experience (building software since 2012) across large-scale web platforms, distributed services, AI agent tooling, and 0-to-1 ventures. Former technical lead on **Google Site Kit** at 10up, shipping **236 merged pull requests** and 3 canonical design documents to a plugin powering **3M+ production websites**. Co-Founder & Head of Engineering at **Purrfect Software Limited** leading an **18-person** team, lead architect of **Jasper**, author of **Agyis Harness**, and co-founder of an outpatient physical rehabilitation clinic.
 
 ---
 
-## Core Technical Competencies
+## Core Focus
 
-* **Languages & Runtimes:** TypeScript, JavaScript (ESNext, Node.js), Python, PHP, Shell/Bash, SQL
-* **Frontend & Web Platform:** React (18/19), Next.js (15/16 App Router, Server Components), Turborepo, Tailwind CSS, Storybook
-* **Mobile & Cross-Platform:** React Native, Expo, Expo Router, React Native Paper, React Navigation, Native Android Bridges
-* **Backend & Distributed Systems:** Node.js (Fastify, Express), Hexagonal Architecture, Transactional Outbox Pattern, Concurrency Leases, Sharding, SaaS Control Planes
-* **Databases & Persistence:** PostgreSQL, MySQL, Prisma ORM, Drizzle ORM, Redis (caching, leases), Checksum Migrations
-* **Testing & Quality:** Jest, Vitest, React Testing Library, Playwright, BackstopJS Visual Regression Testing, PHPUnit
-* **Linux Systems & DevOps:** Arch Linux, systemd services, PipeWire, Docker, GitHub Actions CI/CD, GCP, Linux Systems Administration
+* **Web & Mobile Platforms:** TypeScript, JavaScript, React, Next.js, React Native / Expo, Svelte, Tauri, Tailwind CSS, Storybook
+* **Backend & Distributed Systems:** Node.js, Fastify, tRPC, PostgreSQL, Prisma, Drizzle ORM, Redis, multi-tenant SaaS control planes
+* **AI & Agent Tooling:** Deterministic execution harnesses, lifecycle hooks, context compaction, loop detection, MCP servers, approval gates (`purrmission`)
+* **Linux & Systems:** Python, Rust, C/C++, PHP, Arch Linux, KDE Plasma Wayland, systemd, PipeWire audio, Docker, GitHub Actions, Google Cloud
 * **Spoken Languages:** English (Professional working proficiency), Bengali (Native)
 
 ---
@@ -29,87 +27,61 @@ Staff-level Systems Architect and Founding Engineer with 6+ years of professiona
 
 ### **Purrfect Software Limited** | *Remote / Dhaka, Bangladesh*
 **Co-Founder & Head of Engineering** • *Oct 2025 – Present*
-* Directing architecture and technology operations across an 18-person multi-disciplinary team spanning software development, creative design, clinical specialists, and operations.
-* **Jasper Media Platform (`sakibtamim/Jasper`):** Spearheaded architecture and core engineering for a high-resilience Discord media platform and its multi-tenant SaaS evolution.
-  * **Media Streaming Pipeline:** Architected a resilient distributed audio streaming pipeline utilizing an externalized `yt-dlp` and `FFmpeg` daemon, reducing stream interruptions and upstream source throttling by >90%.
-  * **Hosted Jasper SaaS Control Plane:** Designed a logically multi-tenant SaaS control plane allowing community Discord servers to self-onboard with zero DevOps configuration. Engineered per-guild concurrency leases, distributed worker sharding, gateway intent isolation, and graceful drain contracts.
-  * **Interactive Web Client:** Built real-time Next.js web application with synchronized seek bars, alongside a typed Plugin SDK and checksum-tracked PostgreSQL migrations.
-* **Pawthy Secrets CLI (`@psl-oss/pawthy`):** Authored and open-sourced zero-trust developer secret synchronization CLI adopted across all team repositories. Implemented hexagonal architecture, transactional outbox pattern, Fastify REST APIs, and Discord interactive approval webhooks.
-* **Sunshine Physio Platform (`purrfectsoft/sunshine-physio-webapp`):** *Lead Frontend Engineer (Web & Mobile)* • *Sep 2026 – Present*. Architecting clinical triage workflows and appointment scheduling for fully managed client engagement across Next.js 16 web and React Native / Expo mobile with bilingual localization (English/Bengali), Vitest suites, Storybook components, and Drizzle ORM persistence.
-
----
+* Directing architecture, engineering velocity, and client delivery across an **18-person** cross-disciplinary team spanning software engineering, design, and clinical operations.
+* **Jasper Media Platform (`sakibtamim/Jasper`):** Rebuilt the audio pipeline around an isolated `yt-dlp` and `FFmpeg` daemon, cutting stream dropouts and upstream throttling by **>90%**. Designed worker coordination, concurrency leases, a real-time Next.js web player with synchronized seek bars, a typed Plugin SDK, and **Hosted Jasper**, a multi-tenant SaaS control plane enabling Discord communities to self-onboard with zero DevOps setup.
+* **Purrmission (`kuasha420/purrmission`) & Pawthy CLI (`@psl-oss/pawthy`):** Built a Discord-based multi-user approval gate and zero-trust secret synchronization CLI with AES-256-GCM encryption, consent-bound 2FA/TOTP custody, and Guardian approval chains.
+* **Sunshine Physio Platform (Sep 2026 – Present):** Lead Frontend Engineer delivering a bilingual (English/Bengali) clinical triage, booking, and treatment-tracking platform across web and mobile (Next.js, React Native / Expo, Drizzle ORM).
 
 ### **Motion Mechanics Physiotherapy & Rehabilitation Hub** | *Savar, Dhaka*
 **Co-Founder & Platform Architect** • *Oct 2025 – Sep 2026*
-* **Clinic Operations Co-Management:** Co-founded modern physical outpatient rehabilitation clinic on CRP Road in Savar. Co-managed commercial lease negotiations, clinical space buildout, specialized medical hardware procurement, and clinical team staffing across 3 specialties: Neurology, MSK, and Paediatrics. Managed operational P&L and vendor relationships.
-* **mm-website Clinical Platform:** Engineered the clinic's proprietary operations and scheduling platform using Next.js 15, Turborepo, tRPC, Prisma ORM, PostgreSQL, TanStack Query, and Tailwind CSS with custom GCP re-auth wrappers and automated secrets deployment.
+* **Physical Clinic Launch:** Co-founded an outpatient physical rehabilitation clinic on CRP Road in Savar; co-managed commercial lease negotiations, facility buildout, specialized medical hardware procurement, P&L, and staffing across 3 clinical specialties (Neurology, MSK, Paediatrics).
+* **Paperless Clinical Platform:** Built the clinic's scheduling, patient records, and operations platform (`mm-website`) using Next.js, tRPC, Prisma, and PostgreSQL with automated cloud secrets deployment.
 
----
-
-### **Family & Technical R&D Career Break** | *Savar, Dhaka*
-*Sep 2024 – Oct 2025*
-* Planned career break from high-stakes client delivery to focus on family commitments, supporting spouse's degree completion, and fatherhood.
-* Conducted independent research and self-directed upskilling in AI-amplified software engineering, local LLM orchestration, and modern full-stack web architectures.
-* Architected foundational technical blueprints, monorepo scaffolds, and domain specifications that preceded the formation of Purrfect Software Limited.
-
----
+### **Family & Technical R&D Career Break** | *Savar, Dhaka* • *Sep 2024 – Oct 2025*
+* Planned career break to support family commitments, spouse's CSE degree completion, and fatherhood, alongside independent R&D in local LLM orchestration, agent tooling, and systems blueprints that seeded Purrfect Software Limited.
 
 ### **10up** | *Remote (Global)*
-**Senior JavaScript Engineer (React / Full-Stack) — Google Site Kit Lead** • *Aug 2021 – Sep 2024*
-* Dedicated technical lead engineer partnering directly with **Google** on **Site Kit by Google** (`google/site-kit-wp`), Google’s official WordPress plugin active on **3M+ production websites**.
-* Recruited directly on GitHub by 10up's Head of Engineering following foundational open-source component contributions.
-* **Pull Request Authoring:** Authored **236 merged pull requests** directly into Google’s upstream repository across Google Analytics 4 (GA4), Reader Revenue Manager, AdSense, and Search Console.
-* **Technical Design Documents (Approved by Google & 10up Leadership):**
-  * **User Input v2:** Approved by Felix Arntz (Google Tech Lead), Mariya Moeva (Google Lead PM), and Evan Mattson (Associate Director of Engineering, 10up). Redesigned Site Kit’s user goal-alignment questionnaire, state persistence, inline question editing, and personalized Key Metrics dashboard integration.
-  * **Ad Blocking Recovery (ABR):** Approved by Mariya Moeva (Google Lead PM) and Evan Mattson (Associate Director of Engineering, 10up). Architected end-to-end AdSense recovery tag placement, automated snippet injection, publisher messaging, and BackstopJS Visual Regression Testing.
-* **Existing Tags Simplification (ETS) Epic:** Unified cross-product tag detection across Google Analytics (UA/GA4), Tag Manager, and AdSense. Decoupled tag parsing into reusable store factories (`createExistingTagStore`).
-* **Process Leadership & Recognition:** Formulated team-wide "Mid-Point Review" process officially adopted across 10up's Site Kit engineering workflow to minimize PR churn; awarded the **10up Summit "Uppie" Award** (Reykjavik, Iceland, May 2023) for engineering excellence.
-* **Mentorship & Discipline:** Technical orientation buddy for incoming engineers; co-authored 10up internal TypeScript training curriculum.
+**Senior JavaScript Engineer — Google Site Kit Lead** • *Aug 2021 – Sep 2024*
+* Dedicated technical lead partnering directly with **Google** on **Site Kit by Google** (`google/site-kit-wp`), Google's official WordPress plugin active on **3M+ production websites**. Recruited directly on GitHub by 10up's Head of Engineering.
+* **Upstream Product Delivery:** Authored **236 merged pull requests** directly into Google's repository across Google Analytics 4, Reader Revenue Manager, AdSense, and Search Console.
+* **Canonical Technical Design Documents:**
+  * **User Input v2:** Approved by Google Tech Lead & PM; redesigned questionnaire state persistence, async datastore syncing, inline editing, and Key Metrics dashboard integration.
+  * **Ad Blocking Recovery (ABR):** Architected end-to-end AdSense recovery tag placement, automated snippet injection, publisher messaging, and visual regression testing.
+  * **Existing Tags Simplification (ETS):** Unified tag detection across Analytics, Tag Manager, and AdSense via reusable store factories.
+* **Leadership & Honors:** Instituted the team-wide *Mid-Point Review* process, orientation buddy and co-author of 10up's internal TypeScript training curriculum, and winner of the **10up Summit "Uppie" Award** (Reykjavik, Iceland, May 2023).
+
+### **Star IT Limited & Aladdin Studios** | *Dhaka, Bangladesh* • *Feb 2020 – Aug 2021*
+**JavaScript Engineer / Founder**
+* Built the Priyojon Care Telemedicine Suite (live doctor consultations, electronic prescriptions, home healthcare dispatch), Farazi Homecare, Bismillah Matrimonial, and enterprise apps across React Native and Node.js. Published React Native npm libraries leading directly to inbound recruitment by 10up.
+
+### **Earlier Experience (2012 – Feb 2020)**
+* **Savar Digital Polytechnic Institute (Apr 2018 – Feb 2020):** Junior Instructor, Department of Computer Technology. Taught C/C++, JavaScript, PHP, database design, and computer networking; supervised OS and routing labs.
+* **Early Software & Freelance (2012 – 2017):** Built open-source WordPress plugins (`country-state-dropdown-plugin`, 2014), PHP B2B licensing platforms (`namm-b2b-license-delivery`), and early hybrid mobile apps while administering bare-metal Linux servers.
 
 ---
 
-### **Star IT Limited & Aladdin Studios** | *Dhaka, Bangladesh*
-**JavaScript Engineer / Founder (Aladdin Studios)** • *Feb 2020 – Aug 2021*
-* Directed engineering across production repositories spanning telemedicine, matrimony, and enterprise management systems in partnership with Star IT Limited.
-* **Priyojon Care Telemedicine Suite:** Built `priyojon-app`, `priyojon-serviceapp`, and `priyojon-firebase`, providing live doctor-patient consultations, electronic prescription delivery, and home healthcare provider dispatch across React Native and Node.js.
-* Authored foundational open-source component libraries on npm, leading directly to inbound recruitment by 10up's Head of Engineering.
+## Selected AI, Systems & Desktop Projects
+
+* **Agyis Harness (`kuasha420/agyis-harness`):** Deterministic execution harness for Google Antigravity™ that cuts noisy command output by over half while keeping error traces intact, breaks repetitive tool loops, eliminates a 2.6–4x custom-agent quota penalty, and gates completion on passing tests.
+* **Project Immortal (`project-immortal/immortal`):** Cleanroom reimplementation and server emulator for *Paladins: Champions of the Realm* written in Rust.
+* **Knot Mesh (`kuasha420/knot-mesh`):** Distributed Arch Linux and KDE Plasma Wayland workspace mesh linking desktop, laptop, and Steam Deck via virtual displays and remote execution.
+* **MisLTy (`kuasha420/mislty`):** Reverse-engineered Linux desktop suite and control daemon for Qualcomm MDM9600 4G LTE modems with fast mode switching and a PipeWire baseband voice bridge.
+* **Antigravity Arch & Purr (`kuasha420/antigravity-arch`, `kuasha420/purr`):** Native Arch Linux packaging and local repository sync for Google Antigravity; unified multi-source Linux app installer.
+* **JimHa (`kuasha420/jimha`) & Plasma Multiseat KCM (`kuasha420/plasma-multiseat-kcm`):** Toddler-safe fullscreen sensory playground (Tauri, Svelte, Pixi.js); KDE Plasma multi-seat hardware assignment module in QML and C++.
 
 ---
 
-### **Earlier Experience (2012 – 2020)**
-* **Savar Digital Polytechnic Institute:** Junior Instructor, Department of Computer Technology (Apr 2018 – Feb 2020). Lectured diploma students in C/C++, JavaScript, PHP, database schema design, and computer networking.
-* **Early Software Development & Freelance:** Built open-source WordPress plugins, raw PHP B2B licensing engines with cryptographic verification, and early hybrid mobile applications (Cordova/PhoneGap) while administering bare-metal Linux servers (2012 – 2017).
+## Published Open-Source Libraries (10k+ Monthly npm Downloads)
+
+* **`react-native-paper-phone-number-input`:** International phone number input with search modal and country flag picker for React Native Paper.
+* **`react-native-paper-toast` & `react-native-paper-alerts`:** Imperative Material Design toast notifications and cross-platform alert/confirm modal dialogs for React Native.
+* **`mst-persistent-store`:** Persistent MobX-State-Tree store provider and consumer hooks for React and React Native.
 
 ---
 
-## Selected Systems Projects
+## Education, Technical Training & Honors
 
-* **Agyis Harness (`kuasha420/agyis-harness`):** Enterprise extension harness and developer CLI for Google Antigravity™. Sub-second test benchmarks (<25s suite, 1,065 hermetic tests), telemetry lifecycle execution hooks, cleanroom specification verification against typed obligation ledgers, and zero-sudo auto-healing runtime matrix.
-* **Immortal (`project-immortal/immortal`):** Cleanroom reimplementation of Paladins: Champions of the Realm in Rust. High-performance game systems architecture, network protocol reverse engineering, and formal cleanroom obligation ledger verification.
-* **Knot Mesh (`kuasha420/knot-mesh`):** Multi-node distributed Linux/Wayland workspace fabric connecting Arch Linux desktop, laptop, and Steam Deck via KRDP virtual monitors, remote PTY execution, and Linda Tuplespace batching.
-* **Qualcomm 4G LTE Linux Modem Daemon (`mislty`):** Linux desktop suite & control daemon for Qualcomm MDM9600 modems with PipeWire 8kHz narrowband cellular voice bridge native to baseband hardware.
-* **Purrmission (`kuasha420/purrmission`):** Discord-based multi-user approval gate with HTTP API for automated engineering workflows and agent orchestration.
-* **Purr Universal App Engine (`kuasha420/purr`):** Smart multi-source package discovery & priority installer for Arch Linux & KDE Plasma (Project Tuki, CSP-IP).
-* **Plasma Multiseat KCM (`kuasha420/plasma-multiseat-kcm`):** KDE Plasma 6 Multiseat KCM configuration module in QML and C++ for desktop seat isolation and hardware assignment.
-* **Toddler Input Shield (`jimha`):** Linux evdev input interceptor for child hardware isolation in Python (`kuasha420/jimha`).
-
----
-
-## Published Open-Source Libraries (~7,000 Monthly npm Downloads)
-
-| Package / Tool | Registry | Monthly Downloads | Description |
-| :--- | :--- | :---: | :--- |
-| **`react-native-paper-phone-number-input`** | npm package | ~4,100 / mo | International phone number input with search modal and flag picker for React Native Paper. |
-| **`react-native-paper-toast`** | npm package | ~2,140 / mo | Imperative toast notifications component integrated with Material Design / React Native Paper. |
-| **`react-native-paper-alerts`** | npm package | ~520 / mo | Cross-platform imperative alert and confirm modal dialogs for iOS, Android, and Web. |
-| **`mst-persistent-store`** | npm package | ~240 / mo | Persistent MobX-State-Tree store provider and custom hooks for React & React Native. |
-| **`antigravity-manager-bin`** | Arch Linux AUR | AUR package | AUR package maintainer for Antigravity desktop tools. |
-| **`jimha`** | GitHub | Linux evdev | Linux evdev input interceptor for child hardware isolation in Python. |
-
----
-
-## Education & Professional Technical Training
-
-* **Diploma in Computer Technology** (4-Year Engineering Diploma) – Savar Digital Polytechnic Institute, Dhaka *(Conferred 2017)*
-* **B.Sc. in Computer Science & Engineering** (6 of 10 Semesters Completed) – European University of Bangladesh *(Coursework 2018–2023)*
-* **Professional Technical Training:** Red Hat System Administration (RHCE curriculum) • Cisco Networking (CCNA curriculum) – IT Bangla Limited *(2017–2018)*
+* **Diploma in Computer Technology** (4-Year Engineering Diploma) — Savar Digital Polytechnic Institute, Dhaka *(Aug 2013 – Dec 2017; Conferred 2017)*
+* **B.Sc. in Computer Science & Engineering** (6 of 10 Semesters Completed) — European University of Bangladesh *(Coursework 2018–2023)*
+* **Systems & Network Training:** Red Hat System Administration (RHCE curriculum, 2018) & Cisco Networking (CCNA curriculum, 2017) — IT Bangla Limited
+* **Honors & Civic Leadership:** 10up Summit "Uppie" Award Winner (Reykjavik, May 2023); Rover Scout active leadership; precision agriculture horizon (`ChickenTech`).

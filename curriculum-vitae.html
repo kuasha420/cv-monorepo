@@ -1,487 +1,192 @@
 <!DOCTYPE html>
+<!-- AGYIS: ALLOW-SHRINK -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Arafat Zahan - Curriculum Vitae</title>
-  <style>
-    @page {
-      size: A4;
-      margin: 11mm 14mm;
-    }
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 8.9pt;
-      line-height: 1.36;
-      color: #1e293b;
-      background: #ffffff;
-      padding: 0;
-    }
-    a {
-      color: #0284c7;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-    .header {
-      border-bottom: 2px solid #0f172a;
-      padding-bottom: 4px;
-      margin-bottom: 6px;
-    }
-    .name-title {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 2px;
-    }
-    .name {
-      font-size: 19pt;
-      font-weight: 800;
-      color: #0f172a;
-      letter-spacing: -0.5px;
-    }
-    .title {
-      font-size: 10.5pt;
-      font-weight: 600;
-      color: #0284c7;
-    }
-    .contact-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      font-size: 8.2pt;
-      color: #475569;
-    }
-    .contact-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 3px;
-    }
-    .section {
-      margin-bottom: 6px;
-    }
-    .section-title {
-      font-size: 9.2pt;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      color: #0f172a;
-      border-bottom: 1px solid #cbd5e1;
-      padding-bottom: 2px;
-      margin-bottom: 4px;
-      break-after: avoid;
-      page-break-after: avoid;
-    }
-    .summary-text {
-      font-size: 8.6pt;
-      color: #334155;
-      line-height: 1.36;
-      text-align: justify;
-    }
-    .competency-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 2px 12px;
-      font-size: 8.2pt;
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-    .competency-item strong {
-      color: #0f172a;
-    }
-    .competency-item span {
-      color: #334155;
-    }
-    .job {
-      margin-bottom: 6px;
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-    .job-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 1px;
-      break-after: avoid;
-      page-break-after: avoid;
-    }
-    .job-company-role {
-      font-size: 9.1pt;
-      font-weight: 700;
-      color: #0f172a;
-    }
-    .job-role {
-      font-weight: 600;
-      color: #0369a1;
-    }
-    .job-meta {
-      font-size: 8.1pt;
-      color: #64748b;
-      font-weight: 500;
-      white-space: nowrap;
-    }
-    ul.job-bullets {
-      list-style-type: square;
-      padding-left: 14px;
-      font-size: 8.4pt;
-      color: #334155;
-    }
-    ul.job-bullets li {
-      margin-bottom: 1.5px;
-      line-height: 1.32;
-    }
-    ul.job-bullets li strong {
-      color: #0f172a;
-    }
-    ul.sub-bullets {
-      list-style-type: circle;
-      padding-left: 16px;
-      margin-top: 1.5px;
-      margin-bottom: 2px;
-    }
-    ul.sub-bullets li {
-      margin-bottom: 1px;
-    }
-    .oss-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 8.1pt;
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-    .oss-table th, .oss-table td {
-      border: 1px solid #e2e8f0;
-      padding: 3px 6px;
-      text-align: left;
-    }
-    .oss-table th {
-      background: #f8fafc;
-      font-weight: 700;
-      color: #0f172a;
-    }
-    .oss-table td strong {
-      color: #0f172a;
-    }
-    .edu-item {
-      display: flex;
-      justify-content: space-between;
-      font-size: 8.4pt;
-      margin-bottom: 2px;
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-    .edu-degree strong {
-      color: #0f172a;
-    }
-    .edu-meta {
-      font-size: 8pt;
-      color: #64748b;
-      white-space: nowrap;
-    }
-    .certs-line {
-      font-size: 8.2pt;
-      color: #334155;
-      margin-top: 2px;
-    }
-    .certs-line strong {
-      color: #0f172a;
-    }
-    .chickentech-box {
-      background: #f8fafc;
-      border-left: 3px solid #0284c7;
-      padding: 4px 8px;
-      margin-top: 4px;
-      font-size: 8.1pt;
-      color: #334155;
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-
-    @media print {
-      body {
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-    }
-  </style>
+  <title>Arafat Zahan - Comprehensive Curriculum Vitae</title>
+  <link rel="stylesheet" href="cv-print.css">
 </head>
-<body>
+<body class="page-3">
 
-  <!-- HEADER -->
-  <header class="header">
-    <div class="name-title">
-      <h1 class="name">Arafat Zahan</h1>
-      <span class="title">Principal Systems Architect / Founding Engineer</span>
+  <header class="cv-header">
+    <div class="cv-header-top">
+      <h1 class="cv-name">Arafat Zahan</h1>
+      <div class="cv-role">Principal Systems Architect, AI &amp; Founding Engineer</div>
     </div>
-    <div class="contact-bar">
-      <span class="contact-item">Savar, Dhaka, Bangladesh (UTC+6)</span>
-      <span class="contact-item">&bull;</span>
-      <span class="contact-item"><a href="mailto:kuasha420@gmail.com">kuasha420@gmail.com</a></span>
-      <span class="contact-item">&bull;</span>
-      <span class="contact-item">+880 1841 832 034</span>
-      <span class="contact-item">&bull;</span>
-      <span class="contact-item"><a href="https://kuasha.xyz">kuasha.xyz</a></span>
-      <span class="contact-item">&bull;</span>
-      <span class="contact-item"><a href="https://github.com/kuasha420">github.com/kuasha420</a></span>
-      <span class="contact-item">&bull;</span>
-      <span class="contact-item"><a href="https://www.npmjs.com/~kuasha420">npmjs.com/~kuasha420</a></span>
-      <span class="contact-item">&bull;</span>
-      <span class="contact-item"><a href="https://www.linkedin.com/in/arafat-zahan-a03502394/">LinkedIn</a></span>
+    <div class="cv-contact">
+      <span>Savar, Dhaka, Bangladesh (UTC+6) · Open to Remote Global</span>
+      <span class="sep">|</span>
+      <a href="mailto:kuasha420@gmail.com">kuasha420@gmail.com</a>
+      <span class="sep">|</span>
+      <span>+880 1841 832 034</span>
+      <span class="sep">|</span>
+      <a href="https://kuasha.xyz">kuasha.xyz</a>
+      <span class="sep">|</span>
+      <a href="https://github.com/kuasha420">github.com/kuasha420</a>
+      <span class="sep">|</span>
+      <a href="https://www.npmjs.com/~kuasha420">npmjs.com/~kuasha420</a>
+      <span class="sep">|</span>
+      <a href="https://www.linkedin.com/in/arafat-zahan-a03502394/">LinkedIn</a>
     </div>
   </header>
 
-  <!-- PROFESSIONAL SUMMARY -->
-  <section class="section">
-    <h2 class="section-title">Professional Summary</h2>
-    <p class="summary-text">
-      Staff-level Systems Architect and Founding Engineer with 6+ years of professional software engineering experience (building software since 2012). Former technical lead on <strong>Google Site Kit</strong> at 10up, authoring 236 merged pull requests in Google's upstream repository and Google-approved technical design documents for an ecosystem powering <strong>3M+ active production websites</strong>. Lead architect of <strong>Jasper</strong>, designing a resilient distributed streaming pipeline and <strong>Hosted Jasper</strong>, a logically multi-tenant SaaS control plane with zero DevOps onboarding. Co-founder and platform architect of an outpatient physical rehabilitation clinic, directing physical facility launch and engineering its paperless clinical platform. Deep technical depth across TypeScript, Next.js (15/16), React, React Native / Expo, Node.js backend services, PostgreSQL, and Linux systems architecture.
+  <section class="cv-section">
+    <h2 class="cv-section-title">Summary</h2>
+    <p class="cv-summary">
+      Software engineer and systems architect with 6+ years of professional experience (building software since 2012) across large-scale web platforms, distributed services, AI agent tooling, and 0-to-1 ventures. Former technical lead on <strong>Google Site Kit</strong> at 10up, shipping <strong>236 merged pull requests</strong> and 3 canonical design documents to a plugin powering <strong>3M+ production websites</strong>. Co-Founder &amp; Head of Engineering at <strong>Purrfect Software Limited</strong> leading an <strong>18-person</strong> team, lead architect of <strong>Jasper</strong>, author of <strong>Agyis Harness</strong>, and co-founder of an outpatient physical rehabilitation clinic.
     </p>
   </section>
 
-  <!-- CORE TECHNICAL COMPETENCIES -->
-  <section class="section">
-    <h2 class="section-title">Core Technical Competencies</h2>
-    <div class="competency-grid">
-      <div class="competency-item">
-        <strong>Languages & Runtimes:</strong>
-        <span>TypeScript, JavaScript (ESNext, Node.js), Python, PHP, Shell/Bash, SQL</span>
-      </div>
-      <div class="competency-item">
-        <strong>Frontend & Web Platform:</strong>
-        <span>React (18/19), Next.js (15/16 App Router, Server Components), Turborepo, Tailwind CSS, Storybook</span>
-      </div>
-      <div class="competency-item">
-        <strong>Mobile & Cross-Platform:</strong>
-        <span>React Native, Expo, Expo Router, React Native Paper, React Navigation, Native Android Bridges</span>
-      </div>
-      <div class="competency-item">
-        <strong>Backend & Distributed Systems:</strong>
-        <span>Node.js (Fastify, Express), Hexagonal Architecture, Transactional Outbox, Concurrency Leases, Sharding</span>
-      </div>
-      <div class="competency-item">
-        <strong>Databases & Persistence:</strong>
-        <span>PostgreSQL, MySQL, Prisma ORM, Drizzle ORM, Redis (caching, leases), Checksum Migrations</span>
-      </div>
-      <div class="competency-item">
-        <strong>Testing & Quality:</strong>
-        <span>Jest, Vitest, React Testing Library, Playwright, BackstopJS Visual Regression Testing (VRT), PHPUnit</span>
-      </div>
-      <div class="competency-item">
-        <strong>Linux Systems & DevOps:</strong>
-        <span>Arch Linux, systemd services, PipeWire, Docker, GitHub Actions CI/CD, GCP, Linux Systems Administration</span>
-      </div>
-      <div class="competency-item">
-        <strong>Spoken Languages:</strong>
-        <span>English (Professional working proficiency), Bengali (Native)</span>
-      </div>
+  <section class="cv-section">
+    <h2 class="cv-section-title">Core Focus</h2>
+    <div class="comp-grid">
+      <div class="comp-row"><strong>Web &amp; Mobile:</strong> TypeScript, JavaScript, React, Next.js, React Native / Expo, Svelte, Tauri, Tailwind CSS, Storybook</div>
+      <div class="comp-row"><strong>Backend &amp; Data:</strong> Node.js, Fastify, tRPC, PostgreSQL, Prisma, Drizzle ORM, Redis, multi-tenant SaaS control planes</div>
+      <div class="comp-row"><strong>AI &amp; Agent Tooling:</strong> Deterministic execution harnesses, lifecycle hooks, context compaction, loop detection, MCP servers, approval gates</div>
+      <div class="comp-row"><strong>Linux &amp; Systems:</strong> Python, Rust, C/C++, PHP, Arch Linux, KDE Plasma Wayland, systemd, PipeWire, Docker, GitHub Actions, Google Cloud</div>
     </div>
   </section>
 
-  <!-- PROFESSIONAL EXPERIENCE -->
-  <section class="section">
-    <h2 class="section-title">Professional Experience</h2>
+  <section class="cv-section">
+    <h2 class="cv-section-title">Professional Experience</h2>
 
-    <!-- PSL -->
-    <div class="job">
-      <div class="job-header">
-        <div class="job-company-role">
-          Purrfect Software Limited &bull; <span class="job-role">Co-Founder & Head of Engineering</span>
-        </div>
-        <div class="job-meta">Remote / Dhaka, Bangladesh &bull; Oct 2025 &ndash; Present</div>
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Purrfect Software Limited &bull; <span class="entry-sub">Co-Founder &amp; Head of Engineering</span></div>
+        <div class="entry-meta">Remote / Dhaka, Bangladesh &bull; Oct 2025 &ndash; Present</div>
       </div>
-      <ul class="job-bullets">
-        <li>Directing architecture and technology operations across an 18-person multi-disciplinary team spanning software development, creative design, clinical specialists, and operations.</li>
-        <li><strong>Jasper Media Platform:</strong> Spearheaded architecture and core engineering for a high-resilience Discord media platform and its multi-tenant SaaS evolution (<a href="https://github.com/sakibtamim/Jasper">sakibtamim/Jasper</a>).
+      <ul class="bullets">
+        <li>Directing architecture, engineering velocity, and client delivery across an <strong>18-person</strong> cross-disciplinary team spanning software engineering, design, and clinical operations.</li>
+        <li><strong>Jasper Media Platform (<code>sakibtamim/Jasper</code>):</strong> Rebuilt the audio pipeline around an isolated <code>yt-dlp</code> and <code>FFmpeg</code> daemon, cutting stream dropouts and upstream throttling by <strong>&gt;90%</strong>. Designed worker coordination, concurrency leases, a real-time Next.js web player with synchronized seek bars, a typed Plugin SDK, and <strong>Hosted Jasper</strong>, a multi-tenant SaaS control plane enabling Discord communities to self-onboard with zero DevOps setup.</li>
+        <li><strong>Purrmission (<code>kuasha420/purrmission</code>) &amp; Pawthy CLI (<code>@psl-oss/pawthy</code>):</strong> Built a Discord-based multi-user approval gate and zero-trust secret sync CLI with AES-256-GCM encryption, consent-bound 2FA/TOTP custody, and Guardian approval chains.</li>
+        <li><strong>Sunshine Physio Platform (Sep 2026 &ndash; Present):</strong> <em>Lead Frontend Engineer.</em> Delivering a bilingual (English/Bengali) clinical triage, booking, and treatment-tracking platform across web and mobile (Next.js, React Native / Expo, Drizzle ORM).</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Motion Mechanics Physiotherapy &amp; Rehabilitation Hub &bull; <span class="entry-sub">Co-Founder &amp; Platform Architect</span></div>
+        <div class="entry-meta">Savar, Dhaka &bull; Oct 2025 &ndash; Sep 2026</div>
+      </div>
+      <ul class="bullets">
+        <li><strong>Physical Clinic Launch:</strong> Co-founded an outpatient physical rehabilitation clinic on CRP Road in Savar; co-managed commercial lease negotiations, facility buildout, specialized medical hardware procurement, P&amp;L, and staffing across 3 clinical specialties (Neurology, MSK, Paediatrics).</li>
+        <li><strong>Paperless Clinical Platform:</strong> Built the clinic's scheduling, patient records, and operations platform using Next.js, tRPC, Prisma, and PostgreSQL with automated cloud secrets deployment.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Family &amp; Technical R&amp;D Career Break &bull; <span class="entry-sub">Independent Researcher</span></div>
+        <div class="entry-meta">Savar, Dhaka &bull; Sep 2024 &ndash; Oct 2025</div>
+      </div>
+      <ul class="bullets">
+        <li>Planned career break to support family commitments, spouse's CSE degree completion, and fatherhood, alongside independent R&amp;D in local LLM orchestration, agent tooling, and systems blueprints that seeded Purrfect Software Limited.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">10up &bull; <span class="entry-sub">Senior JavaScript Engineer &mdash; Google Site Kit Lead</span></div>
+        <div class="entry-meta">Remote (Global) &bull; Aug 2021 &ndash; Sep 2024</div>
+      </div>
+      <ul class="bullets">
+        <li>Dedicated technical lead partnering directly with <strong>Google</strong> on <strong>Site Kit by Google</strong> (<code>google/site-kit-wp</code>), Google's official WordPress plugin active on <strong>3M+ production websites</strong>. Recruited directly on GitHub by 10up's Head of Engineering.</li>
+        <li><strong>Upstream Delivery:</strong> Authored <strong>236 merged pull requests</strong> directly into Google's repository across Google Analytics 4, Reader Revenue Manager, AdSense, and Search Console.</li>
+        <li><strong>Canonical Technical Design Documents:</strong>
           <ul class="sub-bullets">
-            <li><strong>Media Streaming Pipeline:</strong> Architected a resilient distributed audio streaming pipeline utilizing an externalized <code>yt-dlp</code> and <code>FFmpeg</code> daemon, reducing stream interruptions and upstream source throttling by &gt;90%.</li>
-            <li><strong>Hosted Jasper SaaS Control Plane:</strong> Designed a logically multi-tenant SaaS control plane allowing community Discord servers to self-onboard with zero DevOps configuration. Engineered per-guild concurrency leases, distributed worker sharding, gateway intent isolation, and graceful drain contracts.</li>
-            <li><strong>Interactive Web Client:</strong> Built real-time Next.js web application with synchronized seek bars, alongside a typed Plugin SDK and checksum-tracked PostgreSQL migrations.</li>
+            <li><strong>User Input v2:</strong> Approved by Google Tech Lead &amp; PM; redesigned questionnaire state persistence, async datastore syncing, inline editing, and Key Metrics dashboard integration.</li>
+            <li><strong>Ad Blocking Recovery (ABR):</strong> Architected end-to-end AdSense recovery tag placement, automated snippet injection, publisher messaging, and visual regression testing.</li>
+            <li><strong>Existing Tags Simplification (ETS):</strong> Unified tag detection across Analytics, Tag Manager, and AdSense via reusable store factories.</li>
           </ul>
         </li>
-        <li><strong>Pawthy Secrets CLI:</strong> Authored and open-sourced <strong>Pawthy</strong> (<code>@psl-oss/pawthy</code>), a zero-trust developer secret synchronization CLI adopted across all team repositories. Implemented hexagonal architecture, transactional outbox pattern, Fastify REST APIs, and Discord interactive approval webhooks.</li>
-        <li><strong>Sunshine Physio Platform:</strong> <em>Lead Frontend Engineer (Web & Mobile)</em> &bull; <em>Sep 2026 &ndash; Present</em>. Architecting clinical triage workflows and appointment scheduling for fully managed client engagement (<a href="https://github.com/purrfectsoft/sunshine-physio-webapp">purrfectsoft/sunshine-physio-webapp</a>) across Next.js 16 web and React Native / Expo mobile with bilingual localization (English/Bengali), Vitest suites, Storybook components, and Drizzle ORM persistence.</li>
+        <li><strong>Leadership &amp; Honors:</strong> Instituted the team-wide <em>Mid-Point Review</em> process, orientation buddy &amp; co-author of 10up TypeScript curriculum, and winner of the <strong>10up Summit "Uppie" Award</strong> (Reykjavik, Iceland, May 2023).</li>
       </ul>
     </div>
 
-    <!-- Motion Mechanics -->
-    <div class="job">
-      <div class="job-header">
-        <div class="job-company-role">
-          Motion Mechanics Physiotherapy & Rehabilitation Hub &bull; <span class="job-role">Co-Founder & Platform Architect</span>
-        </div>
-        <div class="job-meta">Savar, Dhaka &bull; Oct 2025 &ndash; Sep 2026</div>
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Star IT Limited &amp; Aladdin Studios &bull; <span class="entry-sub">JavaScript Engineer / Founder (Aladdin Studios)</span></div>
+        <div class="entry-meta">Dhaka, Bangladesh &bull; Feb 2020 &ndash; Aug 2021</div>
       </div>
-      <ul class="job-bullets">
-        <li><strong>Clinic Operations Co-Management:</strong> Co-founded modern physical outpatient rehabilitation clinic on CRP Road in Savar. Co-managed commercial lease negotiations, clinical space buildout, specialized medical hardware procurement, and clinical team staffing across 3 specialties: Neurology, MSK, and Paediatrics. Managed operational P&L and vendor relationships.</li>
-        <li><strong>mm-website Clinical Platform:</strong> Engineered the clinic's proprietary operations and scheduling platform using Next.js 15, Turborepo, tRPC, Prisma ORM, PostgreSQL, TanStack Query, and Tailwind CSS with custom GCP re-auth wrappers and automated secrets deployment.</li>
+      <ul class="bullets">
+        <li>Built the <strong>Priyojon Care Telemedicine Suite</strong> (live doctor consultations, electronic prescriptions, home healthcare dispatch), Farazi Homecare, Bismillah Matrimonial, and enterprise apps across React Native and Node.js. Published React Native npm libraries leading directly to inbound recruitment by 10up.</li>
       </ul>
     </div>
 
-    <!-- Family & Technical R&D Break -->
-    <div class="job">
-      <div class="job-header">
-        <div class="job-company-role">
-          Family & Technical R&D Career Break &bull; <span class="job-role">Independent Systems Research & Family Commitments</span>
-        </div>
-        <div class="job-meta">Savar, Dhaka &bull; Sep 2024 &ndash; Oct 2025</div>
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Earlier Experience &bull; <span class="entry-sub">Academic Instruction, WordPress &amp; Systems Development</span></div>
+        <div class="entry-meta">2012 &ndash; Feb 2020</div>
       </div>
-      <ul class="job-bullets">
-        <li>Planned career break from high-stakes client delivery to focus on family commitments, supporting spouse's degree completion, and fatherhood.</li>
-        <li>Conducted independent research and self-directed upskilling in AI-amplified software engineering, local LLM orchestration, and modern full-stack web architectures; authored architectural blueprints and monorepo scaffolds that preceded Purrfect Software Limited.</li>
-      </ul>
-    </div>
-
-    <!-- 10up -->
-    <div class="job">
-      <div class="job-header">
-        <div class="job-company-role">
-          10up &bull; <span class="job-role">Senior JavaScript Engineer (React / Full-Stack) &mdash; Google Site Kit Lead</span>
-        </div>
-        <div class="job-meta">Remote (Global) &bull; Aug 2021 &ndash; Sep 2024</div>
-      </div>
-      <ul class="job-bullets">
-        <li>Dedicated technical lead engineer partnering directly with <strong>Google</strong> on <strong>Site Kit by Google</strong> (<code>google/site-kit-wp</code>), Google’s official WordPress plugin active on <strong>3M+ production websites</strong>.</li>
-        <li>Recruited directly on GitHub by 10up's Head of Engineering following foundational open-source component contributions.</li>
-        <li><strong>Pull Request Authoring:</strong> Authored <strong>236 merged pull requests</strong> directly into Google’s upstream repository across Google Analytics 4 (GA4), Reader Revenue Manager, AdSense, and Search Console.</li>
-        <li><strong>Technical Design Documents (Approved by Google & 10up Leadership):</strong>
-          <ul class="sub-bullets">
-            <li><strong>User Input v2:</strong> Approved by Felix Arntz (Google Tech Lead), Mariya Moeva (Google Lead PM), and Evan Mattson (Associate Director of Engineering, 10up). Redesigned Site Kit’s user goal-alignment questionnaire, state persistence, inline question editing, and personalized Key Metrics dashboard integration.</li>
-            <li><strong>Ad Blocking Recovery (ABR):</strong> Approved by Mariya Moeva (Google Lead PM) and Evan Mattson (Associate Director of Engineering, 10up). Architected end-to-end AdSense recovery tag placement, automated snippet injection, publisher messaging, and BackstopJS Visual Regression Testing.</li>
-          </ul>
-        </li>
-        <li><strong>Existing Tags Simplification (ETS) Epic:</strong> Unified cross-product tag detection across Google Analytics (UA/GA4), Tag Manager, and AdSense. Decoupled tag parsing into reusable store factories (<code>createExistingTagStore</code>).</li>
-        <li><strong>Process Leadership & Recognition:</strong> Formulated team-wide "Mid-Point Review" process officially adopted across 10up's Site Kit engineering workflow to minimize PR churn; awarded the <strong>10up Summit "Uppie" Award</strong> (Reykjavik, Iceland, May 2023) for engineering excellence.</li>
-        <li><strong>Mentorship & Discipline:</strong> Technical orientation buddy for incoming engineers; co-authored 10up internal TypeScript training curriculum.</li>
-      </ul>
-    </div>
-
-    <!-- Star IT / Aladdin Studios -->
-    <div class="job">
-      <div class="job-header">
-        <div class="job-company-role">
-          Star IT Limited & Aladdin Studios &bull; <span class="job-role">JavaScript Engineer / Founder (Aladdin Studios)</span>
-        </div>
-        <div class="job-meta">Dhaka, Bangladesh &bull; Feb 2020 &ndash; Aug 2021</div>
-      </div>
-      <ul class="job-bullets">
-        <li>Directed engineering across production repositories spanning telemedicine, matrimony, and enterprise management systems in partnership with Star IT Limited.</li>
-        <li><strong>Priyojon Care Telemedicine Suite:</strong> Built <code>priyojon-app</code>, <code>priyojon-serviceapp</code>, and <code>priyojon-firebase</code>, providing live doctor-patient consultations, electronic prescription delivery, and home healthcare provider dispatch across React Native and Node.js.</li>
-        <li>Authored foundational open-source component libraries on npm, leading directly to inbound recruitment by 10up's Head of Engineering.</li>
-      </ul>
-    </div>
-
-    <!-- Earlier Experience -->
-    <div class="job">
-      <div class="job-header">
-        <div class="job-company-role">
-          Earlier Experience & Foundational Systems &bull; <span class="job-role">Instructor & Independent Developer</span>
-        </div>
-        <div class="job-meta">Savar, Dhaka &bull; 2012 &ndash; 2020</div>
-      </div>
-      <ul class="job-bullets">
-        <li><strong>Savar Digital Polytechnic Institute:</strong> Junior Instructor, Department of Computer Technology (Apr 2018 &ndash; Feb 2020). Lectured diploma students in C/C++, JavaScript, PHP, database schema design, and computer networking.</li>
-        <li><strong>Early Systems & Freelance Development:</strong> Built open-source WordPress plugins, raw PHP B2B licensing engines with cryptographic verification, and early hybrid mobile applications (Cordova/PhoneGap) while administering bare-metal Linux servers (2012 &ndash; 2017).</li>
+      <ul class="bullets">
+        <li><strong>Savar Digital Polytechnic Institute (Apr 2018 &ndash; Feb 2020):</strong> Junior Instructor, Dept. of Computer Technology. Taught C/C++, JavaScript, PHP, database design, and computer networking; supervised OS and routing labs.</li>
+        <li><strong>Early Software &amp; Freelance (2012 &ndash; 2017):</strong> Built open-source WordPress plugins (<code>country-state-dropdown-plugin</code>, 2014), PHP B2B licensing platforms (<code>namm-b2b-license-delivery</code>), and early hybrid mobile apps while administering bare-metal Linux servers.</li>
       </ul>
     </div>
   </section>
 
-  <!-- SELECTED SYSTEMS PROJECTS -->
-  <section class="section" style="page-break-before: always; break-before: always; margin-top: 10px;">
-    <h2 class="section-title">Selected Systems Projects</h2>
-    <ul class="job-bullets">
-      <li><strong>Agyis Harness (kuasha420/agyis-harness):</strong> Enterprise extension harness and developer CLI for Google Antigravity&trade;. Sub-second test benchmarks (&lt;25s suite, 1,065 hermetic tests), telemetry lifecycle execution hooks, cleanroom specification verification, and zero-sudo auto-healing runtime matrix.</li>
-      <li><strong>Immortal (project-immortal/immortal):</strong> Cleanroom reimplementation of Paladins: Champions of the Realm in Rust. High-performance game systems architecture, network protocol reverse engineering, and formal cleanroom obligation ledger verification.</li>
-      <li><strong>Knot Mesh (kuasha420/knot-mesh):</strong> Multi-node distributed Linux/Wayland workspace fabric connecting Arch Linux desktop, laptop, and Steam Deck via KRDP virtual monitors, remote PTY execution, and Linda Tuplespace batching.</li>
-      <li><strong>Qualcomm 4G LTE Linux Modem Daemon (mislty):</strong> Reverse-engineered Linux desktop suite & control daemon for Qualcomm MDM9600 modems with PipeWire 8kHz narrowband cellular voice bridge native to baseband hardware.</li>
-      <li><strong>Purrmission (kuasha420/purrmission):</strong> Discord-based multi-user approval gate with HTTP API for automated engineering workflows and agent orchestration.</li>
-      <li><strong>Purr Universal App Engine (kuasha420/purr):</strong> Smart multi-source package discovery & priority installer for Arch Linux & KDE Plasma (Project Tuki, CSP-IP).</li>
-      <li><strong>Plasma Multiseat KCM (kuasha420/plasma-multiseat-kcm):</strong> KDE Plasma 6 Multiseat KCM configuration module in QML and C++ for desktop seat isolation and hardware assignment.</li>
-      <li><strong>Toddler Input Shield (jimha):</strong> Linux evdev input interceptor for child hardware isolation in Python (<code>kuasha420/jimha</code>).</li>
+  <section class="cv-section">
+    <h2 class="cv-section-title">Selected AI, Systems &amp; Desktop Projects</h2>
+    <ul class="bullets">
+      <li><strong>Agyis Harness (<code>kuasha420/agyis-harness</code>):</strong> Deterministic execution harness for Google Antigravity&trade; that cuts noisy command output by over half while keeping error traces intact, breaks repetitive tool loops, eliminates a 2.6&ndash;4x custom-agent quota penalty, and gates completion on passing tests.</li>
+      <li><strong>Project Immortal (<code>project-immortal/immortal</code>):</strong> Cleanroom reimplementation and server emulator for <em>Paladins: Champions of the Realm</em> written in Rust.</li>
+      <li><strong>Knot Mesh (<code>kuasha420/knot-mesh</code>):</strong> Distributed Arch Linux and KDE Plasma Wayland workspace mesh linking desktop, laptop, and Steam Deck via virtual displays and remote execution.</li>
+      <li><strong>MisLTy (<code>kuasha420/mislty</code>):</strong> Reverse-engineered Linux desktop suite and control daemon for Qualcomm MDM9600 4G LTE modems with fast mode switching and a PipeWire baseband voice bridge.</li>
+      <li><strong>Antigravity Arch &amp; Purr (<code>kuasha420/antigravity-arch</code>, <code>kuasha420/purr</code>):</strong> Native Arch Linux packaging and local repository sync for Google Antigravity; unified multi-source Linux app installer.</li>
+      <li><strong>JimHa (<code>kuasha420/jimha</code>) &amp; Plasma Multiseat KCM (<code>kuasha420/plasma-multiseat-kcm</code>):</strong> Toddler-safe fullscreen sensory playground (Tauri, Svelte, Pixi.js); KDE Plasma multi-seat hardware assignment module in QML and C++.</li>
     </ul>
   </section>
 
-  <!-- PUBLISHED OPEN-SOURCE LIBRARIES -->
-  <section class="section">
-    <h2 class="section-title">Published Open-Source Libraries (~7,000 Monthly npm Downloads)</h2>
+  <section class="cv-section">
+    <h2 class="cv-section-title">Published Open-Source Libraries (10k+ Monthly npm Downloads)</h2>
     <table class="oss-table">
       <thead>
         <tr>
-          <th>Library / Tool</th>
-          <th>Registry</th>
-          <th>Monthly Downloads</th>
-          <th>Description</th>
+          <th>Package</th>
+          <th>Purpose</th>
+          <th style="text-align:right">Registry</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td><strong>react-native-paper-phone-number-input</strong></td>
-          <td>npm package</td>
-          <td>~4,100 / mo</td>
-          <td>International phone number input with search modal and flag picker for React Native Paper.</td>
+          <td class="name">react-native-paper-phone-number-input</td>
+          <td>International phone number input with search modal and country flag picker for React Native Paper.</td>
+          <td class="metric">npm</td>
         </tr>
         <tr>
-          <td><strong>react-native-paper-toast</strong></td>
-          <td>npm package</td>
-          <td>~2,140 / mo</td>
-          <td>Imperative toast notifications component integrated with Material Design / React Native Paper.</td>
+          <td class="name">react-native-paper-toast</td>
+          <td>Imperative Material Design toast notifications engine, provider, and custom consumer hook.</td>
+          <td class="metric">npm</td>
         </tr>
         <tr>
-          <td><strong>react-native-paper-alerts</strong></td>
-          <td>npm package</td>
-          <td>~520 / mo</td>
+          <td class="name">react-native-paper-alerts</td>
           <td>Cross-platform imperative alert and confirm modal dialogs for iOS, Android, and Web.</td>
+          <td class="metric">npm</td>
         </tr>
         <tr>
-          <td><strong>mst-persistent-store</strong></td>
-          <td>npm package</td>
-          <td>~240 / mo</td>
-          <td>Persistent MobX-State-Tree store provider and custom hooks for React & React Native.</td>
-        </tr>
-        <tr>
-          <td><strong>antigravity-manager-bin</strong></td>
-          <td>Arch Linux AUR</td>
-          <td>AUR package</td>
-          <td>AUR package maintainer for Antigravity desktop tools.</td>
-        </tr>
-        <tr>
-          <td><strong>jimha</strong></td>
-          <td>GitHub</td>
-          <td>Linux evdev</td>
-          <td>Linux evdev input interceptor for child hardware isolation in Python.</td>
+          <td class="name">mst-persistent-store</td>
+          <td>Persistent MobX-State-Tree store provider and consumer hooks for React and React Native.</td>
+          <td class="metric">npm</td>
         </tr>
       </tbody>
     </table>
   </section>
 
-  <!-- EDUCATION & PROFESSIONAL TECHNICAL TRAINING -->
-  <section class="section">
-    <h2 class="section-title">Education & Professional Technical Training</h2>
-    <div class="edu-item">
-      <div class="edu-degree"><strong>Diploma in Computer Technology</strong> (4-Year Engineering Diploma) &ndash; Savar Digital Polytechnic Institute, Dhaka</div>
-      <div class="edu-meta">Conferred 2017</div>
+  <section class="cv-section">
+    <h2 class="cv-section-title">Education, Technical Training &amp; Honors</h2>
+    <div class="edu-row">
+      <div><strong>Diploma in Computer Technology</strong> (4-Year Engineering Diploma) &mdash; Savar Digital Polytechnic Institute, Dhaka</div>
+      <div class="edu-meta">Aug 2013 &ndash; Dec 2017</div>
     </div>
-    <div class="edu-item">
-      <div class="edu-degree"><strong>B.Sc. in Computer Science & Engineering</strong> (6 of 10 Semesters Completed) &ndash; European University of Bangladesh</div>
-      <div class="edu-meta">Coursework 2018&ndash;2023</div>
+    <div class="edu-row">
+      <div><strong>B.Sc. in Computer Science &amp; Engineering</strong> (6 of 10 Semesters Completed) &mdash; European University of Bangladesh</div>
+      <div class="edu-meta">2018 &ndash; 2023</div>
     </div>
-    <div class="certs-line">
-      <strong>Professional Technical Training:</strong> Red Hat System Administration (RHCE curriculum) &bull; Cisco Networking (CCNA curriculum) &ndash; IT Bangla Limited (2017&ndash;2018)
+    <div class="training-line">
+      <strong>Systems Training:</strong> Red Hat System Administration (RHCE curriculum, 2018) &bull; Cisco Networking (CCNA curriculum, 2017) &mdash; IT Bangla Limited
     </div>
-  </section>
-
-  <!-- HONORS & HORIZON -->
-  <section class="section">
-    <h2 class="section-title">Honors & The Horizon</h2>
-    <div class="certs-line">
-      <strong>Honors:</strong> 10up Summit "Uppie" Award Winner (Reykjavik, Iceland, May 2023) for engineering excellence on Google Site Kit.
-    </div>
-    <div class="chickentech-box">
-      <strong>The Horizon (ChickenTech):</strong> Advancing scalable, resilient production platforms today; on an eventual trajectory to automated precision agriculture at <strong>ChickenTech</strong>.
+    <div class="training-line">
+      <strong>Honors &amp; Civic:</strong> 10up Summit "Uppie" Award Winner (Reykjavik, May 2023) &bull; Rover Scout active leadership &bull; Precision agriculture horizon (ChickenTech)
     </div>
   </section>
 

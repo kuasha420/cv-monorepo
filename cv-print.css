@@ -1,0 +1,379 @@
+/* Architectural Swiss Editorial Print Stylesheet — Arafat Zahan CV Suite (2026) */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@page {
+  size: A4;
+  margin: 13mm 15mm;
+}
+
+body.page-1 {
+  font-size: 8.75pt;
+  line-height: 1.35;
+}
+
+body.page-3 {
+  font-size: 9.85pt;
+  line-height: 1.48;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --ink: #111318;
+  --slate: #2E3440;
+  --muted: #525B6C;
+  --accent: #1B4DFF;
+  --rule: #D6DAE2;
+  --surface: #F7F8FA;
+  --font-sans: "Plus Jakarta Sans", "Adwaita Sans", "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Adwaita Mono", "Liberation Mono", ui-monospace, monospace;
+}
+
+html {
+  background: #ffffff;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 9.75pt;
+  line-height: 1.46;
+  color: var(--ink);
+  background: #ffffff;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  text-align: left;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  color: var(--ink);
+  background: var(--surface);
+  padding: 0.5pt 3pt;
+  border-radius: 2pt;
+}
+
+/* Header */
+.cv-header {
+  border-bottom: 1.75pt solid var(--ink);
+  padding-bottom: 6pt;
+  margin-bottom: 8pt;
+}
+
+.cv-header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12pt;
+  margin-bottom: 3pt;
+}
+
+.cv-name {
+  font-size: 19pt;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  line-height: 1.05;
+}
+
+.cv-role {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: -0.01em;
+  text-align: right;
+}
+
+.cv-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3pt 9pt;
+  font-size: 8.1pt;
+  color: var(--muted);
+}
+
+.cv-contact span.sep {
+  color: var(--rule);
+}
+
+/* Sections */
+.cv-section {
+  margin-bottom: 10pt;
+}
+
+.cv-section-title {
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  border-bottom: 0.75pt solid var(--rule);
+  padding-bottom: 2.5pt;
+  margin-bottom: 6pt;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.cv-summary {
+  color: var(--slate);
+  font-size: 9.2pt;
+  line-height: 1.44;
+}
+
+/* Competency Matrix (Flat Typographic Rows) */
+.comp-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3.5pt 16pt;
+  font-size: 8.55pt;
+  color: var(--slate);
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.comp-row strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* Experience & System Entries */
+.entry {
+  margin-bottom: 8.5pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8pt;
+  margin-bottom: 2pt;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.entry-title {
+  font-size: 9.1pt;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.entry-sub {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.entry-meta {
+  font-size: 8pt;
+  color: var(--muted);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+ul.bullets {
+  list-style: none;
+  padding-left: 0;
+  color: var(--slate);
+}
+
+ul.bullets > li {
+  position: relative;
+  padding-left: 9pt;
+  margin-bottom: 2pt;
+}
+
+ul.bullets > li::before {
+  content: "▪";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--accent);
+  font-size: 7.5pt;
+  line-height: 1.55;
+}
+
+ul.bullets li strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+ul.sub-bullets {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 1.5pt;
+}
+
+ul.sub-bullets > li {
+  position: relative;
+  padding-left: 9pt;
+  margin-bottom: 1.2pt;
+  font-size: 8.45pt;
+}
+
+ul.sub-bullets > li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--muted);
+}
+
+/* Clean Hairline-Ruled Table for OSS / Metrics */
+.oss-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.2pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.oss-table th,
+.oss-table td {
+  padding: 2.5pt 4pt;
+  border-bottom: 0.5pt solid var(--rule);
+  vertical-align: top;
+}
+
+.oss-table th {
+  font-size: 7.6pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  text-align: left;
+  border-bottom: 0.75pt solid var(--ink);
+}
+
+.oss-table td.metric {
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--accent);
+  text-align: right;
+}
+
+.oss-table td.name {
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Two-Column Hairline List for Compact OSS / Systems */
+.compact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3pt 16pt;
+  font-size: 8.2pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.compact-item {
+  border-bottom: 0.5pt solid var(--rule);
+  padding-bottom: 2.5pt;
+}
+
+.compact-item-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 6pt;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.compact-item-metric {
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.compact-item-desc {
+  color: var(--slate);
+  font-size: 7.95pt;
+  line-height: 1.28;
+  margin-top: 0.5pt;
+}
+
+/* Education */
+.edu-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10pt;
+  font-size: 8.4pt;
+  margin-bottom: 2pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.edu-row strong {
+  color: var(--ink);
+}
+
+.edu-meta {
+  font-size: 8pt;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.training-line {
+  font-size: 8.2pt;
+  color: var(--slate);
+  margin-top: 2pt;
+}
+
+.training-line strong {
+  color: var(--ink);
+}
+
+/* Compact 1-page Executive overrides */
+body.page-1 .cv-summary {
+  font-size: 8.55pt;
+  line-height: 1.34;
+}
+body.page-1 .comp-grid {
+  font-size: 8.1pt;
+  gap: 2pt 12pt;
+}
+body.page-1 .entry-title {
+  font-size: 8.75pt;
+}
+body.page-1 .cv-header {
+  padding-bottom: 4.5pt;
+  margin-bottom: 6pt;
+}
+body.page-1 .cv-name {
+  font-size: 17.5pt;
+}
+body.page-1 .cv-section {
+  margin-bottom: 5.5pt;
+}
+body.page-1 .cv-section-title {
+  margin-bottom: 3.5pt;
+}
+body.page-1 .entry {
+  margin-bottom: 4.5pt;
+}
+body.page-1 ul.bullets > li {
+  margin-bottom: 1.2pt;
+}
+
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
