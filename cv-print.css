@@ -225,6 +225,8 @@ ul.bullets > li {
   position: relative;
   padding-left: 9pt;
   margin-bottom: 2pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 ul.bullets > li::before {

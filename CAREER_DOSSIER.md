@@ -42,7 +42,7 @@
 ### B. Motion Mechanics Physiotherapy & Rehabilitation Hub (Oct 2025 – Sep 2026)
 **Co-Founder & Platform Architect** *(Savar, Dhaka)*
 * Co-founded an outpatient physical rehabilitation clinic on CRP Road in Savar, co-managing lease negotiations, facility buildout, specialized medical hardware procurement, and clinical staffing across **3 clinical specialties** (Neurology, Musculoskeletal, and Paediatrics).
-* Built the clinic's paperless scheduling, patient records, and operations platform (`mm-website`) using Next.js, tRPC, Prisma, and PostgreSQL with automated cloud secrets deployment.
+* Built the clinic's paperless scheduling, patient records, and operations platform using Next.js, tRPC, Prisma, and PostgreSQL with automated cloud secrets deployment.
 
 ### C. Family & Technical R&D Career Break (Sep 2024 – Oct 2025)
 * Planned career break to support spouse's CSE degree completion and fatherhood, alongside independent R&D in local LLM orchestration, agent tooling, and systems blueprints that led to Purrfect Software Limited.

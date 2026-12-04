@@ -34,8 +34,8 @@ Software engineer and systems architect with 6+ years of professional experience
 
 ### **Motion Mechanics Physiotherapy & Rehabilitation Hub** | *Savar, Dhaka*
 **Co-Founder & Platform Architect** • *Oct 2025 – Sep 2026*
-* **Physical Clinic Launch:** Co-founded an outpatient physical rehabilitation clinic on CRP Road in Savar; co-managed commercial lease negotiations, facility buildout, specialized medical hardware procurement, P&L, and staffing across 3 clinical specialties (Neurology, MSK, Paediatrics).
-* **Paperless Clinical Platform:** Built the clinic's scheduling, patient records, and operations platform (`mm-website`) using Next.js, tRPC, Prisma, and PostgreSQL with automated cloud secrets deployment.
+* **Physical Clinic Launch:** Co-founded an outpatient physical rehabilitation clinic on CRP Road in Savar; co-managed commercial lease negotiations, facility buildout, specialized physiotherapy equipment procurement (traction units, electrotherapy, treatment plinths), P&L, and staffing across 3 clinical specialties (Neurology, MSK, Paediatrics).
+* **Paperless Clinical Platform:** Built the clinic's patient scheduling, electronic records, and operations platform using Next.js (App Router), tRPC, Prisma, and PostgreSQL with custom Google Cloud Platform service account re-authentication and automated secrets deployment.
 
 ### **Family & Technical R&D Career Break** | *Savar, Dhaka* • *Sep 2024 – Oct 2025*
 * Planned career break to support family commitments, spouse's CSE degree completion, and fatherhood, alongside independent R&D in local LLM orchestration, agent tooling, and systems blueprints that seeded Purrfect Software Limited.
@@ -52,30 +52,42 @@ Software engineer and systems architect with 6+ years of professional experience
 
 ### **Star IT Limited & Aladdin Studios** | *Dhaka, Bangladesh* • *Feb 2020 – Aug 2021*
 **JavaScript Engineer / Founder**
-* Built the Priyojon Care Telemedicine Suite (live doctor consultations, electronic prescriptions, home healthcare dispatch), Farazi Homecare, Bismillah Matrimonial, and enterprise apps across React Native and Node.js. Published React Native npm libraries leading directly to inbound recruitment by 10up.
+* **Priyojon Care Telemedicine Suite:** Built production mobile apps and Node.js backend APIs (`priyojon-app`, `priyojon-serviceapp`, `priyojon-firebase`) enabling live doctor consultations, electronic prescriptions, and home healthcare provider dispatch.
+* **Healthcare, Consumer & Enterprise Delivery:** Delivered **Farazi Homecare**, **Bismillah Matrimonial** (biometric auth and candidate search), and enterprise tools (`starnet`, `irent`, `iBOSCRM`); published React Native UI libraries on npm leading directly to recruitment by 10up.
 
 ### **Earlier Experience (2012 – Feb 2020)**
-* **Savar Digital Polytechnic Institute (Apr 2018 – Feb 2020):** Junior Instructor, Department of Computer Technology. Taught C/C++, JavaScript, PHP, database design, and computer networking; supervised OS and routing labs.
-* **Early Software & Freelance (2012 – 2017):** Built open-source WordPress plugins (`country-state-dropdown-plugin`, 2014), PHP B2B licensing platforms (`namm-b2b-license-delivery`), and early hybrid mobile apps while administering bare-metal Linux servers.
+* **Savar Digital Polytechnic Institute (Apr 2018 – Feb 2020):** Junior Instructor, Department of Computer Technology. Taught C/C++, JavaScript, PHP, database schema design, and computer networking; supervised OS and routing laboratory sessions.
+* **Early Software & Freelance (2012 – 2017):** Built open-source WordPress plugins (`country-state-dropdown-plugin`, 2014), PHP B2B licensing platforms (`namm-b2b-license-delivery`) with cryptographic key verification, and early hybrid mobile apps while administering bare-metal Linux LAMP/LEMP stacks.
 
 ---
 
 ## Selected AI, Systems & Desktop Projects
 
-* **Agyis Harness (`kuasha420/agyis-harness`):** Deterministic execution harness for Google Antigravity™ that cuts noisy command output by over half while keeping error traces intact, breaks repetitive tool loops, eliminates a 2.6–4x custom-agent quota penalty, and gates completion on passing tests.
-* **Project Immortal (`project-immortal/immortal`):** Cleanroom reimplementation and server emulator for *Paladins: Champions of the Realm* written in Rust.
-* **Knot Mesh (`kuasha420/knot-mesh`):** Distributed Arch Linux and KDE Plasma Wayland workspace mesh linking desktop, laptop, and Steam Deck via virtual displays and remote execution.
-* **MisLTy (`kuasha420/mislty`):** Reverse-engineered Linux desktop suite and control daemon for Qualcomm MDM9600 4G LTE modems with fast mode switching and a PipeWire baseband voice bridge.
-* **Antigravity Arch & Purr (`kuasha420/antigravity-arch`, `kuasha420/purr`):** Native Arch Linux packaging and local repository sync for Google Antigravity; unified multi-source Linux app installer.
-* **JimHa (`kuasha420/jimha`) & Plasma Multiseat KCM (`kuasha420/plasma-multiseat-kcm`):** Toddler-safe fullscreen sensory playground (Tauri, Svelte, Pixi.js); KDE Plasma multi-seat hardware assignment module in QML and C++.
+* **Agyis Harness (`kuasha420/agyis-harness`):** Deterministic execution harness for Google Antigravity™ built around empirical session failure audits: cuts noisy command output by more than half while keeping failing traces intact, breaks repetitive tool loops, eliminates a 2.6–4x custom-agent quota penalty upstream via reusable 1x role playbooks, gates completion on passing tests, and includes a live trajectory debugger, cross-session handoff protocol, and Ghidra-assisted cleanroom verification workflows.
+* **Project Immortal (`project-immortal/immortal`):** Cleanroom reimplementation and server emulator for *Paladins: Champions of the Realm* written in Rust, combining network protocol reverse engineering with formal cleanroom obligation verification.
+* **Knot Mesh (`kuasha420/knot-mesh`):** Distributed Arch Linux and KDE Plasma Wayland workspace mesh linking desktop, laptop, and Steam Deck via KRDP virtual displays, remote command execution, and hardware acceleration profiles.
+* **MisLTy (`kuasha420/mislty`):** Reverse-engineered Linux desktop suite (`Qt6/PySide6`, D-Bus IPC) and control daemon for Qualcomm MDM9600 / Aleka UV310 4G LTE modems featuring fast mode switching and a PipeWire narrowband cellular voice bridge native to baseband hardware.
+* **Antigravity Arch & Purr (`kuasha420/antigravity-arch`, `kuasha420/purr`):** Native Arch Linux packaging and local repository sync suite for Google Antigravity; unified multi-source app discovery and priority installer across Pacman, AUR, Flatpak, and AppImage.
+* **JimHa (`kuasha420/jimha`) & Plasma Multiseat KCM (`kuasha420/plasma-multiseat-kcm`):** Toddler-safe fullscreen sensory playground with native PipeWire audio and Linux `evdev` hardware isolation (Tauri, Svelte, Pixi.js, Python); KDE Plasma multi-seat hardware assignment module in QML and C++.
+* **Purrfect Download Manager & Tamagui MCP (`sakibtamim/purrfect-download-manager`, `kuasha420/tamagui-mcp`):** Collaborator on cross-platform desktop download manager integrating `aria2` and `yt-dlp` (Tauri, Next.js); author of an MCP documentation and codebase server for UI teams.
 
 ---
 
 ## Published Open-Source Libraries (10k+ Monthly npm Downloads)
 
-* **`react-native-paper-phone-number-input`:** International phone number input with search modal and country flag picker for React Native Paper.
-* **`react-native-paper-toast` & `react-native-paper-alerts`:** Imperative Material Design toast notifications and cross-platform alert/confirm modal dialogs for React Native.
-* **`mst-persistent-store`:** Persistent MobX-State-Tree store provider and consumer hooks for React and React Native.
+* **`react-native-paper-phone-number-input`:** International phone number input with search modal, E.164 formatting, and country flag picker for React Native Paper.
+* **`react-native-paper-toast`:** Imperative Material Design toast notifications engine, context provider, and custom consumer hook.
+* **`react-native-paper-alerts`:** Cross-platform imperative alert and confirmation modal dialogs for iOS, Android, and Web.
+* **`mst-persistent-store`:** Persistent MobX-State-Tree store provider and consumer hooks with automated storage hydration for React and React Native.
+* **`chakra-ui-icons-compat` & `country-state-dropdown-plugin`:** Compatibility shim easing large migrations to Chakra UI v3; open-source WordPress country/region plugin published in 2014.
+
+---
+
+## Engineering Philosophy & Delivery Standards
+
+* **Empirical Verification & Restraint:** Rely on reproducible test suites, visual regression checks, and observed runtime evidence rather than guesswork across web platforms, distributed daemons, and AI agent workflows.
+* **Early Alignment at Team Scale:** Design documents and structured mid-point checkpoints eliminate late-stage architectural surprises across distributed engineering and cross-disciplinary product teams.
+* **End-to-End Ownership:** Comfortable bridging Linux kernel/daemon internals, relational schemas, accessible React UI systems, and real-world physical operations with clear written communication.
 
 ---
 
@@ -83,5 +95,6 @@ Software engineer and systems architect with 6+ years of professional experience
 
 * **Diploma in Computer Technology** (4-Year Engineering Diploma) — Savar Digital Polytechnic Institute, Dhaka *(Aug 2013 – Dec 2017; Conferred 2017)*
 * **B.Sc. in Computer Science & Engineering** (6 of 10 Semesters Completed) — European University of Bangladesh *(Coursework 2018–2023)*
-* **Systems & Network Training:** Red Hat System Administration (RHCE curriculum, 2018) & Cisco Networking (CCNA curriculum, 2017) — IT Bangla Limited
-* **Honors & Civic Leadership:** 10up Summit "Uppie" Award Winner (Reykjavik, May 2023); Rover Scout active leadership; precision agriculture horizon (`ChickenTech`).
+* **Red Hat System Administration (RHCE Curriculum)** — IT Bangla Limited *(May – Aug 2018)*: Enterprise Linux administration, systemd service control, storage volumes, security policies, and server hardening.
+* **Cisco Networking (CCNA Curriculum)** — IT Bangla Limited *(Aug – Oct 2017)*: Dynamic routing protocols (OSPF, EIGRP), switching, VLAN segmentation, subnetting, and TCP/IP network architecture.
+* **Honors & Civic Leadership:** 10up Summit "Uppie" Award Winner (Reykjavik, May 2023); Rover Scout active leadership; precision free-range agriculture horizon (`ChickenTech`).

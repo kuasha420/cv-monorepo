@@ -4,7 +4,7 @@ set -euo pipefail
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" >/dev/null 2>&1 && pwd)"
 cd "$DIR"
 
-echo "=== Building 6-Document CV Suite via Headless Chrome ==="
+echo "=== Building 7-Document CV Suite via Headless Chrome ==="
 
 CHROME_BIN="/usr/bin/google-chrome-stable"
 if [ ! -f "$CHROME_BIN" ]; then
@@ -41,16 +41,18 @@ build_pdf() {
     echo "  [OK] Generated $pdf_file ($pages pages)"
 }
 
-build_pdf "curriculum-vitae.html"  "Arafat_Zahan_Curriculum_Vitae.pdf"  3
-build_pdf "ai-engineer.html"       "Arafat_Zahan_AI_Engineer_CV.pdf"    2
-build_pdf "systems-architect.html" "Arafat_Zahan_Systems_Architect_CV.pdf" 2
-build_pdf "staff-fullstack.html"   "Arafat_Zahan_Staff_FullStack_CV.pdf" 2
-build_pdf "founding-engineer.html" "Arafat_Zahan_Founding_Engineer_CV.pdf" 2
-build_pdf "executive-resume.html"  "Arafat_Zahan_Executive_Resume.pdf"  1
+build_pdf "curriculum-vitae.html"     "Arafat_Zahan_Curriculum_Vitae.pdf"     3
+build_pdf "ai-engineer.html"          "Arafat_Zahan_AI_Engineer_CV.pdf"       2
+build_pdf "fullstack-ai-engineer.html" "Arafat_Zahan_FullStack_AI_Engineer_CV.pdf" 2
+build_pdf "systems-architect.html"    "Arafat_Zahan_Systems_Architect_CV.pdf" 2
+build_pdf "staff-fullstack.html"      "Arafat_Zahan_Staff_FullStack_CV.pdf"   2
+build_pdf "founding-engineer.html"    "Arafat_Zahan_Founding_Engineer_CV.pdf" 2
+build_pdf "executive-resume.html"     "Arafat_Zahan_Executive_Resume.pdf"     1
 
 PDFS=(
     "Arafat_Zahan_Curriculum_Vitae.pdf"
     "Arafat_Zahan_AI_Engineer_CV.pdf"
+    "Arafat_Zahan_FullStack_AI_Engineer_CV.pdf"
     "Arafat_Zahan_Systems_Architect_CV.pdf"
     "Arafat_Zahan_Staff_FullStack_CV.pdf"
     "Arafat_Zahan_Founding_Engineer_CV.pdf"
@@ -65,7 +67,7 @@ if [ -d "$PORTFOLIO_DIR" ]; then
         cp "$pdf" "$PORTFOLIO_DIR/assets/pdf/"
     done
     cp "Arafat_Zahan_Curriculum_Vitae.pdf" "$PORTFOLIO_DIR/assets/doc/cv.pdf"
-    echo "  [OK] Mirrored 6 PDFs to $PORTFOLIO_DIR/assets/pdf/ and assets/doc/cv.pdf"
+    echo "  [OK] Mirrored 7 PDFs to $PORTFOLIO_DIR/assets/pdf/ and assets/doc/cv.pdf"
 fi
 
 KXYZ_DIR="${KXYZ_DIR:-/home/kuasha/Documents/kuasha.xyz}"
@@ -75,7 +77,7 @@ if [ -d "$KXYZ_DIR" ]; then
     for pdf in "${PDFS[@]}"; do
         cp "$pdf" "$KXYZ_DIR/assets/pdf/"
     done
-    echo "  [OK] Mirrored 6 PDFs to $KXYZ_DIR/assets/pdf/"
+    echo "  [OK] Mirrored 7 PDFs to $KXYZ_DIR/assets/pdf/"
 fi
 
-echo "=== All 6 PDFs compiled, page-verified, and mirrored successfully! ==="
+echo "=== All 7 PDFs compiled, page-verified, and mirrored successfully! ==="

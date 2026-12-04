@@ -62,15 +62,17 @@ A deterministic runtime harness that stops autonomous coding agents from wasting
 
 ## Selected Open-Source Work
 
-* **`knot-mesh` (`kuasha420/knot-mesh`):** Distributed Arch Linux and KDE Plasma Wayland workspace mesh linking desktop, laptop, and Steam Deck via virtual displays and remote execution.
-* **`immortal` (`project-immortal/immortal`) & `mislty` (`kuasha420/mislty`):** Cleanroom *Paladins* server emulator written in Rust; reverse-engineered Linux control daemon and PipeWire voice bridge for Qualcomm 4G LTE modems.
-* **`antigravity-arch` & `tamagui-mcp`:** Native Arch Linux packaging and local repository sync for Google Antigravity; Model Context Protocol documentation server for Tamagui.
+* **`tamagui-mcp` & `knot-mesh`:** Model Context Protocol documentation/codebase server for UI engineering; distributed Arch Linux & KDE Plasma workspace mesh linking desktop, laptop, and Steam Deck.
+* **`antigravity-arch` & `purr`:** Native Arch Linux packaging and local repository sync for Google Antigravity; unified multi-source Linux app installer.
+* **`immortal` & `mislty`:** Cleanroom *Paladins* server emulator written in Rust; reverse-engineered Linux daemon and PipeWire voice bridge for Qualcomm 4G LTE modems.
+* **`jimha` & `plasma-multiseat-kcm`:** Linux `evdev` toddler sensory playground (Tauri, Svelte); KDE Plasma workstation multi-seat KCM module.
 * **React Native UI Libraries:** Author of `react-native-paper-phone-number-input`, `react-native-paper-toast`, `react-native-paper-alerts`, and `mst-persistent-store` (10k+ combined monthly npm downloads).
 
 ---
 
-## Education & Technical Training
+## Education, Technical Training & Recognition
 
 * **Diploma in Computer Technology** (4-Year Engineering Diploma) — Savar Digital Polytechnic Institute *(Conferred 2017)*
 * **B.Sc. in Computer Science & Engineering** (6 of 10 Semesters Completed) — European University of Bangladesh *(2018–2023)*
 * **Systems & Network Training:** Red Hat System Administration (RHCE curriculum) & Cisco Networking (CCNA curriculum) — IT Bangla Limited *(2017–2018)*
+* **Honors & Civic:** 10up Summit "Uppie" Award Winner (Reykjavik, May 2023) • Active Rover Scout leadership • Long-term ChickenTech agricultural telemetry horizon

@@ -58,10 +58,16 @@
         <div class="entry-meta">Remote (Global) &bull; Aug 2021 &ndash; Sep 2024</div>
       </div>
       <ul class="bullets">
-        <li>Dedicated technical lead partnering directly with <strong>Google</strong> on <strong>Site Kit by Google</strong> (<code>google/site-kit-wp</code>), Google's official WordPress plugin active on <strong>3M+ production websites</strong>.</li>
-        <li><strong>Upstream Delivery:</strong> Authored <strong>236 merged pull requests</strong> directly into Google's repository across Google Analytics 4, Reader Revenue Manager, AdSense, and Search Console.</li>
-        <li><strong>Canonical Design Docs:</strong> Authored <em>User Input v2</em> (state persistence &amp; Key Metrics), <em>Ad Blocking Recovery</em> (automated AdSense snippet placement &amp; visual regression testing), and <em>Existing Tags Simplification</em>.</li>
-        <li><strong>Leadership &amp; Honors:</strong> Instituted the team-wide <em>Mid-Point Review</em> process, co-authored 10up's internal TypeScript training curriculum, and won the <strong>10up Summit "Uppie" Award</strong> (Reykjavik, May 2023).</li>
+        <li>Dedicated technical lead partnering directly with <strong>Google</strong> on <strong>Site Kit by Google</strong> (<code>google/site-kit-wp</code>), Google's official WordPress plugin active on <strong>3M+ production websites</strong>. Recruited directly on GitHub by 10up's Head of Engineering.</li>
+        <li><strong>Upstream Product Delivery:</strong> Authored <strong>236 merged pull requests</strong> directly into Google's repository across Google Analytics 4, Reader Revenue Manager, AdSense, and Search Console.</li>
+        <li><strong>Canonical Design Docs:</strong>
+          <ul class="sub-bullets">
+            <li><strong>User Input v2:</strong> Reviewed and approved by Google Tech Lead &amp; PM (Felix Arntz, Mariya Moeva, Evan Mattson); redesigned questionnaire persistence, async datastore syncing, inline edits, and Key Metrics integration.</li>
+            <li><strong>Ad Blocking Recovery (ABR):</strong> Delivered end-to-end AdSense recovery tag placement, automated script snippet injection, publisher messaging, and visual regression testing.</li>
+            <li><strong>Existing Tags Simplification (ETS):</strong> Unified duplicate tag detection across Analytics, Tag Manager, and AdSense via reusable store factories (<code>createExistingTagStore</code>).</li>
+          </ul>
+        </li>
+        <li><strong>Engineering Leadership &amp; Honors:</strong> Instituted the team-wide <em>Mid-Point Review</em> process preventing late PR churn, mentored incoming engineers as technical orientation buddy, co-authored 10up's internal TypeScript curriculum, presented CSS Modules talks, and won the <strong>10up Summit "Uppie" Award</strong> (Reykjavik, May 2023).</li>
       </ul>
     </div>
 
@@ -71,10 +77,10 @@
         <div class="entry-meta">Remote / Dhaka &bull; Oct 2025 &ndash; Present</div>
       </div>
       <ul class="bullets">
-        <li>Directing architecture and product delivery across an <strong>18-person</strong> cross-disciplinary team.</li>
-        <li><strong>Sunshine Physio Platform (Sep 2026 &ndash; Present):</strong> Lead Frontend Engineer building a bilingual (English/Bengali) clinical triage, booking, and treatment-tracking platform across web and mobile (Next.js, React Native / Expo, Drizzle ORM).</li>
-        <li><strong>Jasper Web &amp; SaaS Platform (<code>sakibtamim/Jasper</code>):</strong> Built a real-time Next.js web player with synchronized seek bars, typed Plugin SDK, and multi-tenant SaaS control plane alongside an isolated audio daemon cutting dropouts <strong>&gt;90%</strong>.</li>
-        <li><strong>Purrmission (<code>kuasha420/purrmission</code>) &amp; Pawthy (<code>@psl-oss/pawthy</code>):</strong> Built a Discord approval gate and encrypted developer secret sync CLI (TypeScript, Fastify, Prisma).</li>
+        <li>Directing architecture and full-stack product delivery across an <strong>18-person</strong> cross-disciplinary team spanning software engineering, design, and clinical operations.</li>
+        <li><strong>Sunshine Physio Platform (Sep 2026 &ndash; Present):</strong> Lead Frontend Engineer building a bilingual (English/Bengali) clinical triage, appointment booking, role-based access, and treatment-tracking platform across Next.js web and React Native / Expo mobile with Storybook UI primitives, automated Vitest suites, and Drizzle ORM.</li>
+        <li><strong>Jasper Web &amp; SaaS Platform (<code>sakibtamim/Jasper</code>):</strong> Built a real-time Next.js web player with synchronized track scrubbing, typed Plugin SDK, checksum-tracked PostgreSQL migrations, and <strong>Hosted Jasper</strong> multi-tenant SaaS control plane alongside an isolated audio daemon cutting dropouts <strong>&gt;90%</strong>.</li>
+        <li><strong>Purrmission (<code>kuasha420/purrmission</code>) &amp; Pawthy (<code>@psl-oss/pawthy</code>):</strong> Built a Discord approval gate and encrypted developer secret sync CLI using hexagonal ports, transactional outbox, Fastify APIs, and Prisma.</li>
       </ul>
     </div>
 
@@ -84,7 +90,17 @@
         <div class="entry-meta">Savar, Dhaka &bull; Oct 2025 &ndash; Sep 2026</div>
       </div>
       <ul class="bullets">
-        <li>Built the clinic's paperless scheduling, patient records, and operations platform using Next.js, tRPC, Prisma, and PostgreSQL alongside launching the physical clinic. <em>(Preceded by planned family &amp; R&amp;D break, Sep 2024&ndash;Oct 2025.)</em></li>
+        <li>Built the clinic's paperless scheduling, electronic patient records, and operations platform using Next.js (App Router), tRPC, Prisma ORM, and PostgreSQL with GCP automated secrets deployment alongside launching the physical clinic across 3 specialties.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Family &amp; Independent R&amp;D Break &bull; <span class="entry-sub">Researcher</span></div>
+        <div class="entry-meta">Savar, Dhaka &bull; Sep 2024 &ndash; Oct 2025</div>
+      </div>
+      <ul class="bullets">
+        <li>Planned career break supporting spouse's CSE degree completion and fatherhood while researching local LLM orchestration, clean monorepo architecture, and deterministic agent workflows.</li>
       </ul>
     </div>
 
@@ -94,9 +110,29 @@
         <div class="entry-meta">Dhaka &bull; Feb 2020 &ndash; Aug 2021</div>
       </div>
       <ul class="bullets">
-        <li>Built the Priyojon Care Telemedicine Suite (React Native, Node.js), Farazi Homecare, and enterprise web/mobile apps; published React Native npm libraries leading directly to inbound recruitment by 10up. <em>Earlier: Junior Instructor, Savar Digital Polytechnic Institute (2018&ndash;2020); web/WordPress development since 2012.</em></li>
+        <li><strong>Priyojon Care Telemedicine Suite:</strong> Built production mobile apps and Node.js backend APIs (<code>priyojon-app</code>, <code>priyojon-serviceapp</code>, <code>priyojon-firebase</code>) for live doctor consultations, e-prescriptions, and provider dispatch.</li>
+        <li><strong>Consumer &amp; Enterprise Platforms:</strong> Delivered <strong>Farazi Homecare</strong>, <strong>Bismillah Matrimonial</strong> (biometric auth), and enterprise software (<code>starnet</code> ISP management, <code>irent</code> property accounting, <code>iBOSCRM</code>); published React Native UI libraries prompting recruitment by 10up.</li>
       </ul>
     </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Savar Digital Polytechnic Institute &amp; Early Web &bull; <span class="entry-sub">Instructor &amp; Web Developer</span></div>
+        <div class="entry-meta">2012 &ndash; Feb 2020</div>
+      </div>
+      <ul class="bullets">
+        <li><strong>Savar Digital Polytechnic Institute (Apr 2018 &ndash; Feb 2020):</strong> Junior Instructor in Computer Technology teaching C/C++, JavaScript, PHP, database schema design, and computer networking labs.</li>
+        <li><strong>Early Web &amp; Open Source (2012 &ndash; 2017):</strong> Authored open-source WordPress plugins (<code>country-state-dropdown-plugin</code>, 2014), PHP B2B licensing platforms (<code>namm-b2b-license-delivery</code>), hybrid mobile apps, and managed LAMP/LEMP servers.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cv-section">
+    <h2 class="cv-section-title">Frontend &amp; Platform Standards</h2>
+    <ul class="bullets">
+      <li><strong>Composable Design Systems &amp; Accessibility:</strong> Deliver isolated Storybook primitives, clean CSS/Tailwind design tokens, keyboard navigation, and bilingual UI workflows with shared TypeScript contracts.</li>
+      <li><strong>Automated Verification &amp; Review Cadence:</strong> Back releases with Jest/Vitest suites, Playwright browser tests, automated visual regression diffs, and early <em>Mid-Point Review</em> checkpoints.</li>
+    </ul>
   </section>
 
   <section class="cv-section">
@@ -104,7 +140,7 @@
     <div class="compact-grid">
       <div class="compact-item">
         <div class="compact-item-head"><span>react-native-paper-phone-number-input</span><span class="compact-item-metric">npm</span></div>
-        <div class="compact-item-desc">International phone number input with search modal and country flag picker for React Native Paper.</div>
+        <div class="compact-item-desc">International phone number input with search modal, E.164 formatting, and country flag picker.</div>
       </div>
       <div class="compact-item">
         <div class="compact-item-head"><span>react-native-paper-toast &amp; paper-alerts</span><span class="compact-item-metric">npm</span></div>
@@ -115,14 +151,22 @@
         <div class="compact-item-desc">Persistent MobX-State-Tree store provider and consumer hooks with automated storage hydration.</div>
       </div>
       <div class="compact-item">
+        <div class="compact-item-head"><span>chakra-ui-icons-compat &amp; tamagui-mcp</span><span class="compact-item-metric">npm / MCP</span></div>
+        <div class="compact-item-desc">Chakra UI v3 icon migration shim package; Model Context Protocol UI documentation server.</div>
+      </div>
+      <div class="compact-item">
         <div class="compact-item-head"><span>jimha &amp; purrfect-download-manager</span><span class="compact-item-metric">Tauri / Next.js</span></div>
         <div class="compact-item-desc">Toddler-safe sensory playground (Tauri, Svelte, Pixi.js); collaborator on desktop download manager.</div>
+      </div>
+      <div class="compact-item">
+        <div class="compact-item-head"><span>agyis-harness &amp; country-state-dropdown</span><span class="compact-item-metric">CLI / WordPress</span></div>
+        <div class="compact-item-desc">Deterministic AI coding agent harness; open-source WordPress country/state selector plugin (2014).</div>
       </div>
     </div>
   </section>
 
   <section class="cv-section">
-    <h2 class="cv-section-title">Education &amp; Technical Training</h2>
+    <h2 class="cv-section-title">Education, Technical Training &amp; Recognition</h2>
     <div class="edu-row">
       <div><strong>Diploma in Computer Technology</strong> (4-Year Engineering Diploma) &mdash; Savar Digital Polytechnic Institute</div>
       <div class="edu-meta">Conferred 2017</div>
@@ -132,7 +176,10 @@
       <div class="edu-meta">2018&ndash;2023</div>
     </div>
     <div class="training-line">
-      <strong>Systems Training:</strong> Red Hat System Administration (RHCE curriculum) &bull; Cisco Networking (CCNA curriculum) &mdash; IT Bangla Limited (2017&ndash;2018)
+      <strong>Systems Training:</strong> Red Hat System Administration (RHCE curriculum, 2018) &bull; Cisco Networking (CCNA curriculum, 2017) &mdash; IT Bangla Limited
+    </div>
+    <div class="training-line">
+      <strong>Honors:</strong> 10up Summit "Uppie" Award Winner (Reykjavik, May 2023) &bull; TypeScript curriculum co-author &bull; Rover Scout leadership
     </div>
   </section>
 

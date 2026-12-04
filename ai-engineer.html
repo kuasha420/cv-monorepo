@@ -55,12 +55,12 @@
     <div class="entry">
       <div class="entry-head">
         <div class="entry-title">Agyis Harness (<a href="https://github.com/kuasha420/agyis-harness">kuasha420/agyis-harness</a>) &bull; <span class="entry-sub">Author &amp; Architect</span></div>
-        <div class="entry-meta">Python &bull; Shell</div>
+        <div class="entry-meta">Python &bull; Shell &bull; MCP</div>
       </div>
       <ul class="bullets">
-        <li><strong>Context &amp; Loop Control:</strong> Audited real agent sessions to cut noisy command output by more than half while preserving failing error traces verbatim, and built stateful loop breakers that catch repeated failing tool calls.</li>
-        <li><strong>Cost-Efficient Delegation:</strong> Diagnosed a 2.6&ndash;4x token-quota penalty on custom agent definitions upstream and replaced them with reusable role playbooks running at standard 1x cost.</li>
-        <li><strong>Observability &amp; Completion Gates:</strong> Built a live trajectory debugger, cross-session handoff protocol, and completion checks that prevent agents from declaring work done until project tests pass.</li>
+        <li><strong>Context &amp; Loop Control:</strong> Audited real agent trajectories to cut noisy command output by more than half while preserving failing error traces verbatim, and built stateful loop breakers plus pre-execution safety guards against destructive operations.</li>
+        <li><strong>Cost-Efficient Delegation:</strong> Diagnosed an upstream 2.6&ndash;4x token-quota penalty on custom agent definitions and replaced them with reusable role playbooks running at standard 1x cost.</li>
+        <li><strong>Observability &amp; Completion Gates:</strong> Built a live trajectory debugger, cross-session handoff baton protocol, Ghidra-assisted cleanroom specification verification workflows, and completion gates requiring passing project tests before task sign-off.</li>
       </ul>
     </div>
 
@@ -70,8 +70,8 @@
         <div class="entry-meta">TypeScript &bull; Fastify &bull; Prisma</div>
       </div>
       <ul class="bullets">
-        <li><strong>Human-in-the-Loop Custody:</strong> Built a Discord-based multi-user approval gate and HTTP API so automated agents and services require explicit human sign-off before accessing sensitive secrets or 2FA tokens.</li>
-        <li><strong>Zero-Trust Secret Sync:</strong> Authored the companion <code>@psl-oss/pawthy</code> CLI for encrypted, audit-logged environment synchronization across engineering teams.</li>
+        <li><strong>Human-in-the-Loop Custody:</strong> Built a Discord multi-user approval gate and HTTP API so autonomous agents and backend services require explicit Guardian sign-off before accessing sensitive tokens or 2FA/TOTP credentials.</li>
+        <li><strong>Zero-Trust Secret Sync:</strong> Authored the companion <code>@psl-oss/pawthy</code> CLI with hexagonal domain ports, transactional outbox delivery, AES-256-GCM encryption, and audit-logged environment synchronization across engineering teams.</li>
       </ul>
     </div>
   </section>
@@ -85,9 +85,9 @@
         <div class="entry-meta">Remote / Dhaka &bull; Oct 2025 &ndash; Present</div>
       </div>
       <ul class="bullets">
-        <li>Directing architecture and product delivery across an <strong>18-person</strong> cross-disciplinary team spanning software engineering, design, and clinical operations.</li>
-        <li><strong>Jasper Media Platform (<code>sakibtamim/Jasper</code>):</strong> Rebuilt the audio pipeline around an isolated <code>yt-dlp</code> and <code>FFmpeg</code> daemon, cutting stream dropouts and upstream throttling by <strong>&gt;90%</strong>, and designed a multi-tenant SaaS control plane with zero-ops community onboarding.</li>
-        <li><strong>Sunshine Physio Platform (Sep 2026 &ndash; Present):</strong> Lead Frontend Engineer delivering a bilingual (English/Bengali) clinical triage and appointment platform across web and mobile (Next.js, React Native / Expo).</li>
+        <li>Directing architecture, engineering velocity, and AI-assisted delivery standards across an <strong>18-person</strong> cross-disciplinary team spanning software engineering, design, and clinical operations.</li>
+        <li><strong>Jasper Media Platform (<code>sakibtamim/Jasper</code>):</strong> Rebuilt the audio pipeline around an isolated <code>yt-dlp</code> and <code>FFmpeg</code> daemon, cutting stream dropouts and upstream throttling by <strong>&gt;90%</strong>; designed worker coordination, concurrency leases, a real-time Next.js web player, typed Plugin SDK, and <strong>Hosted Jasper</strong> multi-tenant SaaS control plane.</li>
+        <li><strong>Sunshine Physio Platform (Sep 2026 &ndash; Present):</strong> Lead Frontend Engineer delivering a bilingual (English/Bengali) clinical triage and appointment platform across Next.js web and React Native / Expo mobile with Drizzle ORM.</li>
       </ul>
     </div>
 
@@ -97,7 +97,7 @@
         <div class="entry-meta">Savar, Dhaka &bull; Oct 2025 &ndash; Sep 2026</div>
       </div>
       <ul class="bullets">
-        <li>Co-founded an outpatient physical rehabilitation clinic across 3 clinical specialties (Neurology, MSK, Paediatrics) and built its paperless scheduling and clinical records platform (Next.js, tRPC, PostgreSQL).</li>
+        <li>Co-founded an outpatient physical rehabilitation clinic across 3 clinical specialties (Neurology, MSK, Paediatrics) and built its paperless scheduling, patient records, and operations platform (Next.js, tRPC, Prisma, PostgreSQL) with automated GCP secrets deployment.</li>
       </ul>
     </div>
 
@@ -107,7 +107,7 @@
         <div class="entry-meta">Savar, Dhaka &bull; Sep 2024 &ndash; Oct 2025</div>
       </div>
       <ul class="bullets">
-        <li>Planned career break supporting spouse's CSE degree completion and fatherhood while conducting independent R&amp;D in local LLM orchestration, agent workflows, and systems blueprints.</li>
+        <li>Planned career break supporting spouse's CSE degree completion and fatherhood while conducting independent R&amp;D in local LLM orchestration, deterministic agent workflows, and clean monorepo blueprints that seeded Purrfect Software Limited.</li>
       </ul>
     </div>
 
@@ -117,8 +117,9 @@
         <div class="entry-meta">Remote (Global) &bull; Aug 2021 &ndash; Sep 2024</div>
       </div>
       <ul class="bullets">
-        <li>Technical lead partnering with <strong>Google</strong> on <strong>Site Kit by Google</strong> (<code>google/site-kit-wp</code>), active on <strong>3M+ websites</strong>; authored <strong>236 merged upstream pull requests</strong> across Analytics, AdSense, Search Console, and Reader Revenue Manager.</li>
-        <li>Authored 3 canonical design documents/epics (<em>User Input v2</em>, <em>Ad Blocking Recovery</em>, <em>Existing Tags Simplification</em>), created the team-wide <em>Mid-Point Review</em> process, and won the <strong>10up Summit "Uppie" Award</strong> (Reykjavik, May 2023).</li>
+        <li>Technical lead partnering directly with <strong>Google</strong> on <strong>Site Kit by Google</strong> (<code>google/site-kit-wp</code>), active on <strong>3M+ websites</strong>; authored <strong>236 merged upstream pull requests</strong> across Analytics, AdSense, Search Console, and Reader Revenue Manager.</li>
+        <li><strong>Canonical Design Docs:</strong> Authored <em>User Input v2</em> (approved by Google Tech Lead &amp; PM), <em>Ad Blocking Recovery</em> (automated AdSense snippet placement &amp; visual regression testing), and <em>Existing Tags Simplification</em> (<code>createExistingTagStore</code>).</li>
+        <li><strong>Leadership &amp; Honors:</strong> Instituted the team-wide <em>Mid-Point Review</em> process, mentored new engineers, co-authored 10up's TypeScript curriculum, and won the <strong>10up Summit "Uppie" Award</strong> (Reykjavik, May 2023).</li>
       </ul>
     </div>
 
@@ -128,35 +129,53 @@
         <div class="entry-meta">Dhaka &bull; Feb 2020 &ndash; Aug 2021</div>
       </div>
       <ul class="bullets">
-        <li>Built the Priyojon Care Telemedicine Suite (React Native, Node.js) and open-source npm libraries that led directly to inbound recruitment by 10up. <em>Earlier: Junior Instructor, Savar Digital Polytechnic Institute (2018&ndash;2020); software development since 2012.</em></li>
+        <li>Built the <strong>Priyojon Care Telemedicine Suite</strong> (live consultations, e-prescriptions, provider dispatch), Farazi Homecare, and Bismillah Matrimonial (React Native, Node.js), plus published open-source React Native packages that led directly to recruitment by 10up.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Savar Digital Polytechnic Institute &amp; Freelance &bull; <span class="entry-sub">Junior Instructor &amp; Software Developer</span></div>
+        <div class="entry-meta">2012 &ndash; Feb 2020</div>
+      </div>
+      <ul class="bullets">
+        <li>Junior Instructor in Computer Technology (2018&ndash;2020) teaching C/C++, JavaScript, PHP, database design, and networking; prior WordPress plugins, B2B PHP licensing platforms, and Linux server administration since 2012.</li>
       </ul>
     </div>
   </section>
 
   <section class="cv-section">
-    <h2 class="cv-section-title">Selected Open-Source Work</h2>
+    <h2 class="cv-section-title">Selected Open-Source &amp; MCP Work</h2>
     <div class="compact-grid">
+      <div class="compact-item">
+        <div class="compact-item-head"><span>tamagui-mcp</span><span class="compact-item-metric">TypeScript / MCP</span></div>
+        <div class="compact-item-desc">Model Context Protocol documentation and codebase server giving coding agents grounded UI library context.</div>
+      </div>
       <div class="compact-item">
         <div class="compact-item-head"><span>knot-mesh</span><span class="compact-item-metric">Linux / Wayland</span></div>
         <div class="compact-item-desc">Distributed Arch Linux &amp; KDE Plasma workspace mesh linking desktop, laptop, and Steam Deck via virtual displays.</div>
       </div>
       <div class="compact-item">
-        <div class="compact-item-head"><span>antigravity-arch &amp; tamagui-mcp</span><span class="compact-item-metric">Python / MCP</span></div>
-        <div class="compact-item-desc">Native Arch Linux packaging and local repo sync for Google Antigravity; MCP documentation server for Tamagui.</div>
+        <div class="compact-item-head"><span>antigravity-arch &amp; purr</span><span class="compact-item-metric">Arch / Python</span></div>
+        <div class="compact-item-desc">Native Arch Linux packaging and local repo sync for Google Antigravity; unified multi-source app installer.</div>
       </div>
       <div class="compact-item">
-        <div class="compact-item-head"><span>immortal &amp; mislty</span><span class="compact-item-metric">Rust / Qt6</span></div>
+        <div class="compact-item-head"><span>immortal &amp; mislty</span><span class="compact-item-metric">Rust / PipeWire</span></div>
         <div class="compact-item-desc">Cleanroom Paladins server emulator in Rust; reverse-engineered Linux daemon &amp; PipeWire bridge for 4G LTE modems.</div>
       </div>
       <div class="compact-item">
+        <div class="compact-item-head"><span>jimha &amp; plasma-multiseat-kcm</span><span class="compact-item-metric">Tauri / C++</span></div>
+        <div class="compact-item-desc">Linux <code>evdev</code> toddler sensory playground (Tauri, Svelte); KDE Plasma workstation multi-seat KCM module.</div>
+      </div>
+      <div class="compact-item">
         <div class="compact-item-head"><span>React Native UI Libraries</span><span class="compact-item-metric">10k+ / mo npm</span></div>
-        <div class="compact-item-desc">Maintainer of <code>phone-number-input</code>, <code>paper-toast</code>, <code>paper-alerts</code>, and <code>mst-persistent-store</code>.</div>
+        <div class="compact-item-desc">Author of <code>phone-number-input</code>, <code>paper-toast</code>, <code>paper-alerts</code>, and <code>mst-persistent-store</code>.</div>
       </div>
     </div>
   </section>
 
   <section class="cv-section">
-    <h2 class="cv-section-title">Education &amp; Technical Training</h2>
+    <h2 class="cv-section-title">Education, Technical Training &amp; Recognition</h2>
     <div class="edu-row">
       <div><strong>Diploma in Computer Technology</strong> (4-Year Engineering Diploma) &mdash; Savar Digital Polytechnic Institute</div>
       <div class="edu-meta">Conferred 2017</div>
@@ -166,7 +185,10 @@
       <div class="edu-meta">2018&ndash;2023</div>
     </div>
     <div class="training-line">
-      <strong>Systems Training:</strong> Red Hat System Administration (RHCE curriculum) &bull; Cisco Networking (CCNA curriculum) &mdash; IT Bangla Limited (2017&ndash;2018)
+      <strong>Systems Training:</strong> Red Hat System Administration (RHCE curriculum, 2018) &bull; Cisco Networking (CCNA curriculum, 2017) &mdash; IT Bangla Limited
+    </div>
+    <div class="training-line">
+      <strong>Honors &amp; Civic:</strong> 10up Summit "Uppie" Award Winner (Reykjavik, May 2023) &bull; Active Rover Scout leadership &bull; Long-term ChickenTech agricultural telemetry horizon
     </div>
   </section>
 
